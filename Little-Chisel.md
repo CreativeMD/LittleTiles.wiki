@@ -15,14 +15,19 @@ Box 3 is the block selector. Click on the box to open a drop-down list of blocks
 
 Box 4 is the function list. Clicking on the box opens a drop-down list of functions including:
 
-      * - Box: The default setting that draws a six faced polygon
-*       - Sphere: Draws an ellipse between two points
-*       - Cylinder: Draws a cylinder between two points with the added option of choosing between facing Up/Down, 
-*                   North/South, and East/West. 
-*       - Wall: Draws a wall between two points that can face U/D/N/S/E/W
-*       - Line: Draws a single tile thick line between any two points. Unlike the wall tool, the line tool is not 
-*               constrained to connecting blocks on the same X, Z, or Z level. 
-*       - Slice: Draws a sloped tile between two points. 
+       - Box: The default setting that draws a six faced polygon
+
+       - Sphere: Draws an ellipse between two points
+
+       - Cylinder: Draws a cylinder between two points with the added option of choosing between facing Up/Down, 
+                   North/South, and East/West. 
+
+       - Wall: Draws a wall between two points that can face U/D/N/S/E/W
+
+       - Line: Draws a single tile thick line between any two points. Unlike the wall tool, the line tool is not 
+               constrained to connecting blocks on the same X, Z, or Z level. 
+       - Slice: Draws a sloped tile between two points. 
+
 
 Box 5 allows you to choose to either hollow out the previous functions as well as selecting the thickness of the function. 
 
