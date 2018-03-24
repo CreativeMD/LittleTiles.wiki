@@ -26,6 +26,7 @@ Box 4 is the function list. Clicking on the box opens a drop-down list of functi
 
        - Line: Draws a single tile thick line between any two points. Unlike the wall tool, the line tool is not 
                constrained to connecting blocks on the same X, Z, or Z level. 
+
        - Slice: Draws a sloped tile between two points. 
 
 
