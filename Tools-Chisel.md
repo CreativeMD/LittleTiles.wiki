@@ -1,1 +1,1 @@
-The _Little Chisel_ ![](https://i.imgur.com/F7A9Jlf.png)
+The _Little Chisel_ ![](https://imgur.com/4Vz0fYk)
