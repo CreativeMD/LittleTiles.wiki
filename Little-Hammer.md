@@ -8,7 +8,7 @@ Open the Little Hammer GUI by right clicking:
 
 The top box is the selector that changes the function of the hammer. The bottom box is the size selector.
 
-Functions:
+_**Functions:**_
 
 **Cube** - Cuts a fixed cube shape from a block or structure. The size of the cube can be changed in the bottom box.
 
