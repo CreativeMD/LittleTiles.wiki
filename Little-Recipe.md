@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/Au2OS41.png)
 
-[WIP - Images to be added later]
+**[WIP - Images to be added later]**
 
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
 
