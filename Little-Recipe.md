@@ -27,13 +27,13 @@ Note that clicking ESC or your Inventory button will NOT save your setting. Alwa
 
 **Sliding Door** - Creates a door that slides in the direction of the axis. For more information, check the Doors section of the wiki.
 
-**Ladder**
+**Ladder** - Creates a functional ladder.
 
-**Bed**
+**Bed** - Creates a functional bed.
 
-**Storage**
+**Storage** - Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the Storage section of the wiki.
 
-**Noclip**
+**Noclip** - Creates a structure you can walk through. Selecting the Cobweb option will make it so you move slow while going through the structure, much like a vanilla Cobweb.
 
 
 
