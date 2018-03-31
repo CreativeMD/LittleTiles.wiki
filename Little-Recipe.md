@@ -31,7 +31,7 @@ Note that clicking ESC or your Inventory button will NOT save your setting. Alwa
 
 **Bed** - Creates a functional bed.
 
-**Storage** - Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the Storage section of the wiki.
+**Storage** - Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the Little Storage section of the wiki.
 
 **Noclip** - Creates a structure you can walk through. Selecting the Cobweb option will make it so you move slow while going through the structure, much like a vanilla Cobweb.
 
