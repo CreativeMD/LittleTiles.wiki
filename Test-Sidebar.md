@@ -1,3 +1,0 @@
-* Tutorials
-  * Tools
-  * Doors
