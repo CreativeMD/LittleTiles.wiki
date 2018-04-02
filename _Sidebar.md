@@ -1,3 +1,5 @@
+* [Home](https://github.com/CreativeMD/LittleTiles/wiki)
+
 * Tools
   * [Little Chisel](https://github.com/CreativeMD/LittleTiles/wiki/Little-Chisel)
   * [Little Container](https://github.com/CreativeMD/LittleTiles/wiki/Little-Container)
