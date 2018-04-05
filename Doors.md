@@ -1,4 +1,4 @@
-**[WIP]**
+**[WIP - Images and Gifs are going to be added as well]**
 
 Here will be located all information regarding the Door and Sliding Door functions of the Little Recipe.
 
