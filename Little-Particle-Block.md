@@ -30,7 +30,7 @@ When placed for the first time, the tile will start emitting smoke particles. In
 
 Note that some particles lack the **Direction of flow** setting. They instead have other settings:
 
-### Spread
+### 2.1 Spread
 
 ![](https://i.imgur.com/SZGW22R.png)
 
@@ -39,7 +39,7 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 **Affected Particles:** instantSpell, spell, witchMagic
 
 
-### Size
+### 2.2 Size
 
 ![](https://i.imgur.com/5GIqzun.png)
 
@@ -47,7 +47,7 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 
 **Affected Particles:** sweepAttack, largeexplode
 
-### Color
+### 2.3 Color
 
 ![mobSpell](https://i.imgur.com/a0UMBoK.png)
 
