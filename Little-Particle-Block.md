@@ -7,9 +7,6 @@ The Particle Block is a special block that can emit various different particles.
 
 When placed for the first time, the tile will start emitting smoke particles. In order to access the GUI, right click the tile.
 
-![Gif](https://media.giphy.com/media/YAYKkfbA1ARdnQxfxk/giphy.gif)
-
-
 
 ## 1. The GUI
 
