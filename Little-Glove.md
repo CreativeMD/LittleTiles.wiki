@@ -1,17 +1,24 @@
+# **Little Glove**
+
 ![](https://i.imgur.com/hPGOJiD.png)
 
 The Little Glove is a very useful tool, used to create shaped LT pieces and replace materials. It replaces the functionality of the hammer in older versions of the mod.
 
 ## Controls:
 
-Left Click - Open GUI
-Right Click - Place
-Middle Click - Pick up Block
-[REPLACE MODE] Shift Right Click - Replaces all of the selected material in a block space
+**Left Click** - Open GUI
 
-There are three modes for the Glove:
+**Right Click** - Place
 
-## 1. Pixel Mode
+**Middle Click** - Pick up Block
+
+**[REPLACE MODE] Shift Right Click** - Replaces all of the selected material in a block space
+
+## Modes
+
+There are 3 different modes in the Little Glove
+
+### 1. Pixel Mode
 ![](https://i.imgur.com/nq6uiek.png)
 
 **1-** Change between modes
@@ -31,20 +38,39 @@ There are three modes for the Glove:
 **8-** Material Selection
 
 
-In Pixel mode you'll be able to sculpt any rectangular prism shaped tile and give it a custom color.
+* In Pixel mode you'll be able to sculpt any rectangular prism shaped tile and give it a custom color.
 
 ![](https://i.imgur.com/jTb4Krt.png)
-## 2. Replace Mode
+### 2. Replace Mode
 
-In Replace mode, right clicking will replace the tile you're aiming at with the tile selected in the glove. 
+* In Replace mode, right clicking will replace the tile you're aiming at with the tile selected in the glove. 
 
 So, for instance, if you made a wooden chair but now wants a iron one, you simply need to select iron in the glove using middle click, then right click the chair in replace mode. 
 
 Let's follow this example: we made a very simple wooden table with a white wool layer on top.
 ![](https://i.imgur.com/dYA5pFm.png)
 
+Now we want to replace the White Wool with Orange Wool. In order to do that we first need to middle click in a Orange Wool block in order to select it in the glove, or choose it from the drop down menu in Pixel Mode.
 
-Note that right clicking will only replace a tile segment, if you wish to replace all specific material in a block space you need to shift right click
+![](https://i.imgur.com/uXqnOHt.png)
+
+![](https://i.imgur.com/OguhGyT.png)
 
 
-## 3. Recipe Mode
+Now right click on the material you want to replace (White Wool) and voilà, it's replaced.
+
+![](https://i.imgur.com/APciEhd.png)
+
+
+**Note that right clicking will only replace a tile segment, if you wish to replace all specific material in a block space you need to shift right click.**
+
+Right Clicking:
+
+![](https://i.imgur.com/4zkzbLO.png)
+
+Shift Right Clicking
+
+![](https://i.imgur.com/hoYhgSy.png)
+
+
+### 3. Recipe Mode
