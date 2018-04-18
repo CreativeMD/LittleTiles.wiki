@@ -26,7 +26,7 @@ When placed for the first time, the tile will start emitting smoke particles. In
 
 **7. Save Settings**
 
-## Other Setting
+## 2. Other Setting
 
 Note that some particles lack the **Direction of flow** setting. They instead have other settings:
 
