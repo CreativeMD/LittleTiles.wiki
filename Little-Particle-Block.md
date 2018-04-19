@@ -42,9 +42,9 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 
 ![directionofflow](https://user-images.githubusercontent.com/29471180/39015203-09697d76-43f3-11e8-9171-8533288069a1.png)
 
-![particle block - direction of flow](https://user-images.githubusercontent.com/29471180/39015033-7ed05efa-43f2-11e8-865b-ccf639dacf79.gif)
-
 **Setting:** Changes the direction the particles flow to, in a XYZ radius.
+
+![particle block - direction of flow](https://user-images.githubusercontent.com/29471180/39015033-7ed05efa-43f2-11e8-865b-ccf639dacf79.gif)
 
 **Affected Particles:** 
 
