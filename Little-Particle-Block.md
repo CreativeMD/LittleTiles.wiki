@@ -138,7 +138,7 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 
 ![particle block - barrier](https://user-images.githubusercontent.com/29471180/39011016-af76958a-43e6-11e8-8c84-63589aba76c7.gif)
 
-* deathsuspend
+* depthsuspend
 
 ![particle block - deathsuspend](https://user-images.githubusercontent.com/29471180/39011029-b73b2394-43e6-11e8-8e38-4ab860da8d41.gif)
 
