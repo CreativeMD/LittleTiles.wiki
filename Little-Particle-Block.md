@@ -24,7 +24,7 @@ In order to access the GUI, right click the tile.
 
 **2. Next particle**
 
-**3. Direction of flow**
+**3. Particle specific setting (in this case, Direction of flow)**
 
 **4. Speed (how many particles are generated per tick)**
 
@@ -34,13 +34,26 @@ In order to access the GUI, right click the tile.
 
 **7. Save Settings**
 
-## 2. Settings
+## 2. Particle Specific Settings
 
 Note that some particles lack the **Direction of flow** setting. They instead have other settings:
 
-### 2.1 Spread
+### 2.1 Direction of Flow
+
+![directionofflow](https://user-images.githubusercontent.com/29471180/39015203-09697d76-43f3-11e8-9171-8533288069a1.png)
+
+![particle block - direction of flow](https://user-images.githubusercontent.com/29471180/39015033-7ed05efa-43f2-11e8-865b-ccf639dacf79.gif)
+
+**Setting:** Changes the direction the particles flow to, in a XYZ radius.
+
+**Affected Particles:** 
+
+### 2.2 Spread
 
 ![](https://i.imgur.com/SZGW22R.png)
+
+
+**Setting:** Checking the **Spread** box will make the particle spread in a spray like shape.
 
 * Spread Unchecked
 
@@ -50,22 +63,24 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 
 ![particle block - spell spread](https://user-images.githubusercontent.com/29471180/39011205-3ce2d7ee-43e7-11e8-8ecd-de0775bf07d4.gif)
 
-**Setting:** Checking the **Spread** box will make the particle spread in a spray like shape.
-
 **Affected Particles:** instantSpell, spell, witchMagic
 
 
-### 2.2 Size
+### 2.3 Size
 
 ![](https://i.imgur.com/5GIqzun.png)
 
 **Setting:** Changes the size of the particle
 
+![particle block - size](https://user-images.githubusercontent.com/29471180/39015023-79298184-43f2-11e8-94fa-28de8bef09f0.gif)
+
 **Affected Particles:** sweepAttack, largeexplode
 
-### 2.3 Color
+### 2.4 Color
 
 ![mobSpell](https://i.imgur.com/a0UMBoK.png)
+
+**Setting:** Changes the color of the particle
 
 * red Dust Uncolored (default setting)
 
@@ -74,8 +89,6 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 * redDust Colored (green)
 
 ![particle block - red dust colored](https://user-images.githubusercontent.com/29471180/39014383-9999c6a6-43f0-11e8-9077-4dd11797cf2c.gif)
-
-**Setting:** Changes the color of the particle
 
 **Affected Particles:** note(to an extent), redDust, mobSpell, mobSpellAmbient
 
