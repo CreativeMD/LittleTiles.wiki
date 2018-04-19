@@ -11,6 +11,8 @@ When placed for the first time, the tile will start emitting smoke particles.
 
 Holding the Wrench tool will disable the particle effects, making it easier to work with them.
 
+![particle block - wrench tool](https://user-images.githubusercontent.com/29471180/39014462-d3864920-43f0-11e8-9ddb-440a686a9ba3.gif)
+
 
 ## 1. The GUI
 
@@ -64,6 +66,14 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 ### 2.3 Color
 
 ![mobSpell](https://i.imgur.com/a0UMBoK.png)
+
+* red Dust Uncolored (default setting)
+
+![particle block - red dust](https://user-images.githubusercontent.com/29471180/39014141-e7b0a626-43ef-11e8-9473-5e06106dc216.gif)
+
+* redDust Colored (green)
+
+![particle block - red dust colored](https://user-images.githubusercontent.com/29471180/39014383-9999c6a6-43f0-11e8-9077-4dd11797cf2c.gif)
 
 **Setting:** Changes the color of the particle
 
@@ -133,38 +143,72 @@ Note that some particles lack the **Direction of flow** setting. They instead ha
 
 * mobappearance
 
+![particle block - mob appearance](https://user-images.githubusercontent.com/29471180/39014151-ee808480-43ef-11e8-82ea-1d58dd2157d7.gif)
+
 * reddust
+
+![particle block - red dust](https://user-images.githubusercontent.com/29471180/39014141-e7b0a626-43ef-11e8-9473-5e06106dc216.gif)
 
 * dripWater
 
-dripLava
+![particle block - water drip](https://user-images.githubusercontent.com/29471180/39014078-b13c05ea-43ef-11e8-903e-157cce1ab8cb.gif)
 
-flame
+* dripLava
 
-splash
+![particle block - lava drip](https://user-images.githubusercontent.com/29471180/39014082-b3271ade-43ef-11e8-9d25-21f13d777556.gif)
 
-mobSpell
+* flame
 
-endRod
+![particle block - flame](https://user-images.githubusercontent.com/29471180/39014294-5e31fb4c-43f0-11e8-8f47-c22bf2856c5d.gif)
 
-mobSpellAmbient
+* splash
 
-damageIndicator
+![particle block - splash](https://user-images.githubusercontent.com/29471180/39014091-b6527bea-43ef-11e8-86ca-8b59421f5a70.gif)
 
-crit
+* mobSpell
 
-fireworkSpark
+![particle block - mobspell](https://user-images.githubusercontent.com/29471180/39014143-ea05460c-43ef-11e8-8f1b-e8e9dd9a127b.gif)
 
-magicCrit
+* endRod
 
-enchantmenttable
+![particle block - endrod](https://user-images.githubusercontent.com/29471180/39014218-1dbfbf90-43f0-11e8-9467-a11343f3a167.gif)
 
-heart
+* mobSpellAmbient
 
-snowballpoof
+![particle block - mobspellambient](https://user-images.githubusercontent.com/29471180/39014147-ebd7676c-43ef-11e8-807a-b7119b95859d.gif)
 
-dragonbreath
+* damageIndicator
 
+![particle block - damageindicator](https://user-images.githubusercontent.com/29471180/39014261-464e7d34-43f0-11e8-9ed7-061d1b28fb86.gif)
+
+* crit
+
+![particle block - crit](https://user-images.githubusercontent.com/29471180/39014265-477e7bf0-43f0-11e8-97aa-c5853bd2c45b.gif)
+
+
+* fireworkSpark
+
+![particle block - fireworkspark](https://user-images.githubusercontent.com/29471180/39014214-1c81f36e-43f0-11e8-8fb5-19cd28a1ba0a.gif)
+
+* magicCrit
+
+![particle block - magiccrit](https://user-images.githubusercontent.com/29471180/39014202-148703a2-43f0-11e8-9ed2-bbad4fa33192.gif)
+
+* enchantmenttable
+
+![particle block - enchantmenttable](https://user-images.githubusercontent.com/29471180/39014259-428ee102-43f0-11e8-95b5-57e7049ea7ac.gif)
+
+* heart
+
+![particle block - heart](https://user-images.githubusercontent.com/29471180/39014212-1ab90a22-43f0-11e8-9efd-f5e8f45259c2.gif)
+
+* snowballpoof
+
+![particle block - snowballpoof](https://user-images.githubusercontent.com/29471180/39014092-b838dcc4-43ef-11e8-94cb-14e728cde515.gif)
+
+* dragonbreath
+
+![particle block - dragonbreath](https://user-images.githubusercontent.com/29471180/39014260-43cf772a-43f0-11e8-813b-89c437c68500.gif)
 
 
 
