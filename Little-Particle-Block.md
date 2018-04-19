@@ -5,7 +5,7 @@ The Particle Block is a special block that can emit various different particles.
 ![](https://i.imgur.com/ZiDssev.png)
 
 
-When placed for the first time, the tile will start emitting smoke particles. Holding the wrench will disable the particle effects, making it easier to work with them.
+When placed for the first time, the tile will start emitting smoke particles. Holding the Wrench tool will disable the particle effects, making it easier to work with them.
 
 In order to access the GUI, right click the tile.
 
