@@ -34,11 +34,12 @@ In order to access the GUI, right click the tile.
 
 **7. Save Settings**
 
+In here you can change the setting of the particle block to suit your needs.
+
 ## 2. Particle Specific Settings
 
-Note that some particles lack the **Direction of flow** setting. They instead have other settings:
+Different particles have different settings, as shoe below:
 
-***
 
 ### 2.1 Direction of Flow
 
