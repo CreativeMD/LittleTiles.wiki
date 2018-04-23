@@ -13,6 +13,10 @@ Holding the Wrench tool will disable the particle effects, making it easier to w
 
 ![particle block - wrench tool](https://user-images.githubusercontent.com/29471180/39014462-d3864920-43f0-11e8-9ddb-440a686a9ba3.gif)
 
+For a general look into the Particle block, check out CreativeMD's (slightly outdated) video made when it was released by clicking on the pic below: 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ack5-zm8Yyw/0.jpg)](https://www.youtube.com/watch?v=Ack5-zm8Yyw)
+
 
 ## 1. The GUI
 
