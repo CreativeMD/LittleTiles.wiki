@@ -1,0 +1,53 @@
+_**I installed the LittleTiles mod but Minecraft is crashing.**_
+
+There are multiple reasons as to why this could be happening:
+1. CreativeCore is not installed;
+
+2. CreativeCore and LittleTiles versions are not compatible. Always pick a LittleTiles version then select the latest CreativeCore version released prior to it;
+
+3. You didn't download it from Curse. Always download the mods from [Curse](https://minecraft.curseforge.com/projects). Other sites have corrupt versions and may include viruses;
+
+4. You're using versions not compatible to your Minecraft version;
+
+***
+
+_**Every LittleTiles structure I make is invisible. How can I fix this?**_
+
+First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Disable Render Regions and Enable VBOs.
+
+***
+
+_**I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?**_
+
+Most likely something is blocking the door. In order of the door to work, the space the door would occupy in the open and closed states needs to be vacant.
+
+***
+
+
+_**I'm trying to break something but it says "Structure not Loaded" and won't allow me to break it. What do I do?**_
+
+In these cases, equip the wrench and break the structure in question. Other mods like WorldEdit also work.
+
+***
+
+_**Does redstone work with the doors?**_
+
+Not yet. Redstone support is planned for a future release. In the meantime, there's a command called _/lt-open_ that can be used via command block. More information on the Commands section.
+
+***
+
+_**Can you port newer features back to 1.7.10/1.8.9/1.10.2**_
+
+At the moment we can only support two versions at the same time (1.11 and 1.12). Since Creative Team consists only of two people, supporting multiple versions would slow down development of new features, delaying them. New releases of older version will only occur for bug fixes.
+
+***
+
+_**Is there any place where I can keep contact with other players that use this mod, or the mod author himself?**_
+
+Why, yes there is! Join us on [Discord](https://discordapp.com/invite/W9QM3fS)!
+
+***
+
+...
+
+More questions will be added as they are made.
