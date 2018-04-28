@@ -87,11 +87,11 @@ In order to avoid this, use this new method:
 
 ## 3.4 **Door** 
 
-Makes a rotating door. The rotation axis can be moved to any area of the structure, in either XYZ axis. With this you can create things like doors, trapdoors, or even other rotating structures. For more information, check the Doors section of the wiki.
+Makes a rotating door. The rotation axis can be moved to any area of the structure, in either XYZ axis. With this you can create things like doors, trapdoors, or even other rotating structures. For more information, check the [Doors](https://github.com/CreativeMD/LittleTiles/wiki/Doors) section of the wiki.
 
 ## 3.5 **Sliding Door** 
 
-Creates a door that slides in the direction of the axis. For more information, check the Doors section of the wiki.
+Creates a door that slides in the direction of the axis. For more information, check the [Doors](https://github.com/CreativeMD/LittleTiles/wiki/Doors) section of the wiki.
 
 ## 3.6 **Ladder** 
 
@@ -118,7 +118,7 @@ Creates a functional bed. The laying position is determined the same way as the 
 
 ## 3.8 **Storage** 
 
-Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the Little Storage section of the wiki.
+Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the [Little Storage](https://github.com/CreativeMD/LittleTiles/wiki/Little-Storage-Block) section of the wiki.
 
 ## 3.9 **Noclip** 
 
