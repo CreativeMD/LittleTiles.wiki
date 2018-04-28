@@ -71,30 +71,56 @@ For chairs that have some sort of cover above the sitting area, a new method nee
 
 This is what happened if you use the method described in 3.3.1:
 
+![chair unconventional wrong](https://user-images.githubusercontent.com/29471180/39400871-1c835aee-4b0f-11e8-9b58-89958dc78dcf.gif)
 
+In order to avoid this, use this new method:
 
+1- Separate the top area of the chair so you the center is uncovered:
 
- The sitting position is automatically calculated based on the tallest tile near the center of the structure.
+![chair unconventional fix 1](https://user-images.githubusercontent.com/29471180/39400872-1fb0f5fa-4b0f-11e8-8e11-72dc086bb0fb.gif)
 
-### 3.4 **Door** 
+2- Put the uncovered chair in the Recipe and then follow the process the same way as in 3.3.1. Place it then place the rest of the chair on top of it.
+
+![chair unconventional fix 2](https://user-images.githubusercontent.com/29471180/39400873-20927db8-4b0f-11e8-9163-ad909fba222a.gif)
+
+**NOTE:** Depending on the size or shape of the chair, it may be difficult or impossible to use Third Person view.
+
+## 3.4 **Door** 
 
 Makes a rotating door. The rotation axis can be moved to any area of the structure, in either XYZ axis. With this you can create things like doors, trapdoors, or even other rotating structures. For more information, check the Doors section of the wiki.
 
-### 3.5 **Sliding Door** - Creates a door that slides in the direction of the axis. For more information, check the Doors section of the wiki.
+## 3.5 **Sliding Door** 
 
-### 3.6 **Ladder** 
+Creates a door that slides in the direction of the axis. For more information, check the Doors section of the wiki.
 
-Creates a functional ladder.It'll work essentially the same way as a standard vanilla MC ladder.
+## 3.6 **Ladder** 
 
-### 3.7 **Bed** 
+Creates a functional ladder. It'll work essentially the same way as a standard vanilla Minecraft ladder.
+
+### 3.6.1. Setting Up
+
+1- Build a ladder using LittleTiles and place it in a Recipe.
+
+![ladder setup](https://user-images.githubusercontent.com/29471180/39400949-9603461c-4b10-11e8-9f1a-4787c27caecb.gif)
+
+2- Using a Wrench, create the Ladder from the recipe and place it wherever you want (unlike vanilla ladders, it's not limited to walls.
+
+![ladder placing](https://user-images.githubusercontent.com/29471180/39400950-970e6938-4b10-11e8-8058-02d0abe6eae9.gif)
+
+3- Climb it!
+
+![ladder using](https://user-images.githubusercontent.com/29471180/39400951-97596988-4b10-11e8-9bd5-f7d4b52334f9.gif)
+
+
+## 3.7 **Bed** 
 
 Creates a functional bed. The laying position is determined the same way as the chair, while the horizontal orientation must be selected in the recipe GUI.
 
-### 3.8 **Storage** 
+## 3.8 **Storage** 
 
 Creates a functional storage. The amount of storage slots is designated by the amount of storage tiles in the structures. For more information, check the Little Storage section of the wiki.
 
-### 3.9 **Noclip** 
+## 3.9 **Noclip** 
 
 Creates a structure you can walk through. Selecting the Cobweb option will make it so you move slow while going through the structure, much like a vanilla Cobweb.
 
