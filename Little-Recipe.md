@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/Au2OS41.png)
 
-                                         **[WIP - Noclip section is not ready]**
+                             **[WIP - Noclip section is not ready]**
 
 # 1. Using it
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
