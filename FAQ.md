@@ -42,6 +42,11 @@ At the moment we can only support two versions at the same time (1.11 and 1.12).
 
 ***
 
+_**Are there any mods that are incompatible with LittleTiles?**_
+
+
+***
+
 _**Is there any place where I can keep contact with other players that use this mod, or the mod author himself?**_
 
 Why, yes there is! Join us on [Discord](https://discordapp.com/invite/W9QM3fS)!
