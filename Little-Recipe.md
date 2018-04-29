@@ -160,7 +160,18 @@ Creates a functional storage. The amount of storage slots is designated by the a
 
 ## 3.9 **Noclip** 
 
-Creates a structure you can walk through. Selecting the Cobweb option will make it so you move slow while going through the structure, much like a vanilla Cobweb.
+Creates a structure you can walk through. 
 
+![2018-04-29_02 14 33](https://user-images.githubusercontent.com/29471180/39403470-7fb15136-4b53-11e8-9814-db143960a4cd.png)
+
+### 3.9.1 Setting Up
+
+**1-** First, create a structure, put it in a Recipe and select the Noclip structure type. Untick the Cobweb Slowness box if you don't wish to be slowed when walking through the structure.
+
+![noclip 1](https://user-images.githubusercontent.com/29471180/39403471-8cf15ed6-4b53-11e8-8811-5d2535bed5b4.gif)
+
+**2-** Use the Wrench to create the structure from the recipe then put it in your world.
+
+![noclip 5](https://user-images.githubusercontent.com/29471180/39403543-e4447406-4b54-11e8-8114-e17577fd6bad.gif)
 
 
