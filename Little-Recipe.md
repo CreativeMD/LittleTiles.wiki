@@ -163,6 +163,12 @@ Creates a structure you can walk through.
 
 ![2018-04-29_02 14 33](https://user-images.githubusercontent.com/29471180/39403470-7fb15136-4b53-11e8-9814-db143960a4cd.png)
 
+**(1)** Type of Structure
+
+**(2)** Cobweb Slowness
+
+**(3)** Save settings
+
 ### 3.9.1 Setting Up
 
 **1-** First, create a structure, put it in a Recipe and select the Noclip structure type. Untick the Cobweb Slowness box if you don't wish to be slowed when walking through the structure.
