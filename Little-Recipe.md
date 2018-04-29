@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/Au2OS41.png)
 
-**[WIP - Images to be added later]**
+                                         **[WIP - Noclip section is not ready]**
 
 # 1. Using it
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
@@ -48,15 +48,15 @@ The sitting position will be the tallest tile in the center of the structure. Fo
 
 ### 3.3.1 How to set up a simple chair:
 
-1- First we need to build a chair, put it into a recipe and select the Chair type;
+**1-** First we need to build a chair, put it into a recipe and select the Chair type;
 
 ![chair setting](https://user-images.githubusercontent.com/29471180/39400803-96b0018e-4b0d-11e8-916c-6ec10c508d65.gif)
 
-2- After that, use the Wrench to create the Chair structure from the recipe;
+**2-** After that, use the Wrench to create the Chair structure from the recipe;
 
 ![chair placing](https://user-images.githubusercontent.com/29471180/39400808-bf5be77e-4b0d-11e8-9b1a-35609de62ede.gif)
 
-3- After you get the Chair in your hand, put it wherever you want and right click it.
+**3-** After you get the Chair in your hand, put it wherever you want and right click it.
 
 ![chair using](https://user-images.githubusercontent.com/29471180/39400809-c26e47ea-4b0d-11e8-9aa1-c2dae7856d8f.gif)
 
@@ -75,11 +75,11 @@ This is what happened if you use the method described in 3.3.1:
 
 In order to avoid this, use this new method:
 
-1- Separate the top area of the chair so you the center is uncovered:
+**1-** Separate the top area of the chair so you the center is uncovered:
 
 ![chair unconventional fix 1](https://user-images.githubusercontent.com/29471180/39400872-1fb0f5fa-4b0f-11e8-8e11-72dc086bb0fb.gif)
 
-2- Put the uncovered chair in the Recipe and then follow the process the same way as in 3.3.1. Place it then place the rest of the chair on top of it.
+**2-** Put the uncovered chair in the Recipe and then follow the process the same way as in 3.3.1. Place it then place the rest of the chair on top of it.
 
 ![chair unconventional fix 2](https://user-images.githubusercontent.com/29471180/39400873-20927db8-4b0f-11e8-9163-ad909fba222a.gif)
 
@@ -99,15 +99,15 @@ Creates a functional ladder. It'll work essentially the same way as a standard v
 
 ### 3.6.1. Setting Up
 
-1- Build a ladder using LittleTiles and place it in a Recipe.
+**1-** Build a ladder using LittleTiles and place it in a Recipe.
 
 ![ladder setup](https://user-images.githubusercontent.com/29471180/39400949-9603461c-4b10-11e8-9f1a-4787c27caecb.gif)
 
-2- Using a Wrench, create the Ladder from the recipe and place it wherever you want (unlike vanilla ladders, it's not limited to walls.
+**2-** Using a Wrench, create the Ladder from the recipe and place it wherever you want (unlike vanilla ladders, it's not limited to walls.
 
 ![ladder placing](https://user-images.githubusercontent.com/29471180/39400950-970e6938-4b10-11e8-8058-02d0abe6eae9.gif)
 
-3- Climb it!
+**3-** Climb it!
 
 ![ladder using](https://user-images.githubusercontent.com/29471180/39400951-97596988-4b10-11e8-9bd5-f7d4b52334f9.gif)
 
@@ -115,6 +115,44 @@ Creates a functional ladder. It'll work essentially the same way as a standard v
 ## 3.7 **Bed** 
 
 Creates a functional bed. The laying position is determined the same way as the chair, while the horizontal orientation must be selected in the recipe GUI.
+
+![gui](https://user-images.githubusercontent.com/29471180/39402698-4326df30-4b3d-11e8-983d-a2b9009a1dbe.png)
+
+**(1)** - Structure Type
+
+**(2)** - Head Position
+
+**(3)** - Preview (top view)
+
+**(4)** - Save settings
+
+### 3.7.1 Direction Setting
+
+
+Before starting, it's important to note that the position you'll be facing is determined by the settings in the Recipe. The default is East, meaning that when you lay down on the bed, the top of your head will be pointing towards East (your view will be facing the opposite direction, West).
+
+The image below will serve as reference for when the setting up process is explained:
+
+![2018-04-28_17 42 41](https://user-images.githubusercontent.com/29471180/39402692-2559c904-4b3d-11e8-90da-7ef6baa510a6.png)
+
+Ingame you can check the cardinal directions by pressing F3:
+
+![2018-04-28_17 42 30](https://user-images.githubusercontent.com/29471180/39402690-0e8e5f28-4b3d-11e8-8e4a-816c48d73417.png)
+
+### 3.7.2 Setting Up
+
+**1-** First, create a bed, put it in a Recipe and select the Bed structure type;
+
+![bed setting 1](https://user-images.githubusercontent.com/29471180/39402745-e0daa04e-4b3e-11e8-9316-06217b738655.gif)
+
+**2-** Then, select the facing direction and use the Wrench to put it in the world. In this case we selected East, meaning that when we lay in the bed our head will be pointing towards the Orange side (East), while we'll be facing the Pink side (West);
+
+![bed setting 2](https://user-images.githubusercontent.com/29471180/39402746-e2cc0708-4b3e-11e8-9d15-60c8e43e36d1.gif)
+
+**3-** For example, setting it as South will make you face the Blue side (North);
+
+![bed setting 3](https://user-images.githubusercontent.com/29471180/39402747-e382d776-4b3e-11e8-963c-c290a81a463e.gif)
+
 
 ## 3.8 **Storage** 
 
