@@ -1,4 +1,4 @@
-# This post is super WIP. While you waiting for the full version, please reflect on this marvelous quote:
+# This post is super WIP. While you wait for the full version, please reflect on this marvelous quote:
 
 
 
