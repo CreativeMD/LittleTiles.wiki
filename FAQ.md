@@ -23,6 +23,16 @@ Most likely something is blocking the door. In order of the door to work, the sp
 
 ***
 
+_**What happens if I use a mod block (like from the Chisel mod) in a LT Structure and later delete that mod? Will my LT Structure disappear?**_
+
+No, it won't. For example, let's say you made a table using spruce planks for the legs and a Marble block from Chisel as the surface. Removing the Chisel mod will cause the surface of the table to display a pink/black checkered texture (default missing texture), while the legs will still be spruce.
+
+***
+_**What if I change the resource pack then?**_
+
+All LT Structures take their textures from the blocks used to build them. If the texture of these blocks changes (via a resource pack) so will the textures on the LT Structure.
+
+***
 
 _**I'm trying to break something but it says "Structure not Loaded" and won't allow me to break it. What do I do?**_
 
