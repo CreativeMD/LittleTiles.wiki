@@ -1,11 +1,3 @@
-![WIP](https://user-images.githubusercontent.com/29471180/39798048-47525ca6-5335-11e8-831e-44512823da40.png)
-
-# This post is super WIP. Information is incomplete and images are still being edited. 
-
-***
-
-
-
 # Useful Commands
 
 # Chat Commands
@@ -16,32 +8,116 @@ Allows you to export/import creations between worlds, as well as share them with
 
 ### Export
 
-/lt-export
+![export](https://user-images.githubusercontent.com/29471180/39876083-b2a3fb72-5448-11e8-9704-adcaea68cb09.gif)
+
+**Command:** /lt-export
 
 Put a Little Recipe in the first slot and click Export. A text will be generated. Click Copy and then paste this text in a .txt file so you don't lose it.
 
 ### Import
 
-/lt-import
+![import](https://user-images.githubusercontent.com/29471180/39876084-b33a659e-5448-11e8-8ae3-a7ab037a2027.gif)
+
+**Command:** /lt-import
 
 Put the text from export and press Paste. This will output a Little Recipe.
 
 ## Open Door
 
-/lt-open x y z
+![opendoor](https://user-images.githubusercontent.com/29471180/39880688-de1cd2f4-5454-11e8-95ff-eca9ace1e891.gif)
 
-Opens all doors at specified coordinate. To get the correct coordinates, stand where the door is, type /lt-open and press TAB to fill in the coordinates.
+**Command:** /lt-open x y z
+
+Opens all doors at specified coordinate. To get the correct coordinates, stand where the door axis is located, type /lt-open and press TAB to fill in the coordinates.
 
 # Keybinds
 
-* Ctrl + Z - Undo an action
+## Undo/Redo
 
-* Ctrl + Y - Redo an action.
+### Undo
 
-* Ctrl + C - Allows to change grid size and filter setting for tools.
+![undo](https://user-images.githubusercontent.com/29471180/39876073-afb1e262-5448-11e8-8bde-219423a06dea.gif)
 
-* M - Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold shift and then press UP and DOWN arrows.
+**Keybind:** Ctrl + Z  
 
-* Ctrl - In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. While using the Chisel, holding Ctrl will force "Fill Mode".
+Undoes an action.
 
-* Shift/Alt - Holding Shift allows you to set the block to the MC grid. While flying, the shift functionality is transferred to the Alt Key.
+### Redo
+
+![redo](https://user-images.githubusercontent.com/29471180/39876075-b05e0ba0-5448-11e8-8d08-e91f58bcc1c6.gif)
+
+**Keybind:** Ctrl + Y 
+
+Redoes an action.
+
+## Open Special Tool Settings
+
+**Keybind:** Ctrl + C
+
+Allows to change grid size and tool settings.
+
+
+
+### Mode 1 - Filter
+
+![2018-05-10_12 16 22](https://user-images.githubusercontent.com/29471180/39877830-4c6d2be4-544d-11e8-8ace-747dfb98fe6d.png)
+
+1. If enabled, disables any filters. The tool will affect all tiles.
+2. Currently filtered block. Allows you to select from your inventory or the creative menu.
+3. Search bar. Writing a block name will filter out the options from the above menu.
+4. 
+5. Grid Size selection.
+
+* **Usable for:** Little Hammer, Little Paintbrush
+
+Allows you to filter specific blocks, so the tools only act on them.
+
+![filter](https://user-images.githubusercontent.com/29471180/39879501-5bc3b53c-5451-11e8-9b93-67dbf75a5252.gif)
+
+### Mode 2 - Placement Mode
+
+![2018-05-10_12 16 40](https://user-images.githubusercontent.com/29471180/39877832-4d76367a-544d-11e8-972a-4a920d8b82c5.png)
+
+1. Placement Mode Selection
+2. Grid Size selection
+3. Placement Mode description
+
+* **Usable for:** Little Chisel, Little Glove, Any Structure
+
+Allows you to select how placement works.
+
+* **Default Mode** - Tile can only be places if there's space for ALL tiles in the aimed block. Note that this only take effect for tiles, placing a tile inside a full MC block will result in a behavior similar to Fill Mode.
+
+![default mode](https://user-images.githubusercontent.com/29471180/39879045-3a76e8d2-5450-11e8-8a17-20f56746c302.gif)
+
+* **Fill Mode** - Tiles can be placed anywhere. Tiles that don't fit will be ignored.
+
+![fill mode](https://user-images.githubusercontent.com/29471180/39879048-3b36f046-5450-11e8-87d1-174f0c3167a0.gif)
+
+* **Overwrite Mode** - Will place all tiles and removing the overlapping space. Works for the Structure recipe type.
+
+![overwrite mode](https://user-images.githubusercontent.com/29471180/39879056-3ca25a56-5450-11e8-9ad1-ee3e8d539990.gif)
+
+* **Replace Mode** - Will ONLY place the tiles in the overlapping space. Won't affect Structure recipe type.
+
+![replace mode](https://user-images.githubusercontent.com/29471180/39879059-3d440a40-5450-11e8-8fe4-8d8b2f968863.gif)
+
+## Mark Mode
+
+![markmode2](https://user-images.githubusercontent.com/29471180/39880078-021ee108-5453-11e8-93b4-a2505a0c7841.gif)
+
+**Keybind:** M
+
+Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold shift and then press UP and DOWN arrows.
+
+## Force Fill Mode
+
+**Keybind:** Ctrl 
+
+In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. While using the Chisel, holding Ctrl will force "Fill Mode".
+
+## Shift alternative while in flight
+
+**Keybind:** Shift/Alt 
+
+Holding Shift allows you to set the block to the MC grid. While flying, the shift functionality is transferred to the Alt Key.
