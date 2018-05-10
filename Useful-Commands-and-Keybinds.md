@@ -110,11 +110,11 @@ Allows you to select how placement works.
 
 Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold shift and then press UP and DOWN arrows.
 
-## Force Fill Mode
+## Change arrow keys movement/Force Fill Mode
 
 **Keybind:** Ctrl 
 
-In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. While using the Chisel, holding Ctrl will force "Fill Mode".
+In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. Will also force "Fill Mode" if using any of the tools that can be affected by it.
 
 ## Shift alternative while in flight
 
