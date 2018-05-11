@@ -4,16 +4,16 @@ Discord: https://discord.gg/KhrGPF
 
 ![](https://img.youtube.com/vi/mLpcnihVPoU/maxresdefault.jpg)
 
-The following pages are still being incomplete. Please be patient until they are finished:
+The following pages are still incomplete. Please be patient until they are finished:
 
-    Little Chisel
-    Little Container
-    Little Hammer
-    Little Liquids
-    Little Wrench
+     Little Chisel
+     Little Container
+     Little Hammer
+     Little Liquids
+     Little Wrench
 
-Others
+    Others
 
-    Online Picture Frame
-    Doors Tutorial
+     Online Picture Frame
+     Doors Tutorial
 
