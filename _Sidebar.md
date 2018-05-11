@@ -14,6 +14,6 @@
   * [Little Storage Block](https://github.com/CreativeMD/LittleTiles/wiki/Little-Storage-Block)
   * [Little Wrench](https://github.com/CreativeMD/LittleTiles/wiki/Little-Wrench)
 
-* Tutorials
-  * Tools
-  * [Doors](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
+* Others
+  * [Online Picture Frame](https://github.com/CreativeMD/LittleTiles/wiki/Online-Picture-Frame)
+  * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
