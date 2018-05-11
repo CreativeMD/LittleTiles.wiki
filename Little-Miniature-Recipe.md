@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/atYHPZa.png)
 
+![2018-05-11_00 07 47](https://user-images.githubusercontent.com/29471180/39904655-618e1fc6-54af-11e8-9a1c-9849c44e7d22.png)
+
 ## About
 
 The Little Miniature Recipe allows you to make a LT miniature out of vanilla Minecraft mods, in any grid scale.
