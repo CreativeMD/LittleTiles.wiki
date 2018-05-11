@@ -8,8 +8,6 @@
 
 The storage blocks allows you to build functional Storage Structures using Little Tiles.
 
-**[EXAMPLE GIF HERE]**
-
 Compared to Minecraft Chests, Little Tiles' Storage Structures have the following advantages:
 
 * Can be placed one next to the other;
