@@ -74,3 +74,13 @@ Shift Right Clicking
 
 
 ### 3. Recipe Mode
+
+Allows you to have the Block Pickup (Middle Mouse) functionality of Creative mode in Survival mode.
+
+* Middle Click:
+
+![glove recipe mode 1](https://user-images.githubusercontent.com/29471180/39905240-b0f7c5c8-54b2-11e8-805f-1e6a2b70e343.gif)
+
+* Shift + Middle Click:
+
+![glove recipe mode 2](https://user-images.githubusercontent.com/29471180/39905241-b1ebe0c2-54b2-11e8-8cc3-2015985e6f03.gif)
