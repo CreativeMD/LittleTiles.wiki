@@ -12,7 +12,7 @@ Compared to Minecraft Chests, Little Tiles' Storage Structures have the followin
 
 * Can be placed one next to the other;
 
-* Can have a customized appearence;
+* Can have a customized appearance;
 
 * Can have a customized amount of slots;
 
