@@ -46,6 +46,12 @@ Not yet. Redstone support is planned for a future release. In the meantime, ther
 
 ***
 
+_**Is there a limit to the amount of structures I can place?**_
+
+Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the CubicChunks mod, as it increases this limit.
+
+***
+
 _**Can you port newer features back to 1.7.10/1.8.9/1.10.2**_
 
 At the moment we can only support two versions at the same time (1.11 and 1.12). Since Creative Team consists only of two people, supporting multiple versions would slow down development of new features, delaying them. New releases of older version will only occur for bug fixes.
