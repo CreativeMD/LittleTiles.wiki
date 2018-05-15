@@ -1,7 +1,7 @@
 * [Home](https://github.com/CreativeMD/LittleTiles/wiki)
 * [Frequently Asked Questions](https://github.com/CreativeMD/LittleTiles/wiki/FAQ)
 * [Useful Commands and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Commands-and-Keybinds)
-* [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibilty)
+* [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 
 * Tools
   * [Little Chisel](https://github.com/CreativeMD/LittleTiles/wiki/Little-Chisel)
