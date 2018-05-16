@@ -46,6 +46,18 @@ Not yet. Redstone support is planned for a future release. In the meantime, ther
 
 ***
 
+_**Do tiles maintain certain block characteristics?**_
+
+For the most part, yes. A structure made of glowstone will emit light, a door made of obsidian will be blast resistant and a hanging concrete structures will still release falling powder particle.
+
+***
+
+_**Is there any way to make a structure emit light without using a light emiting block?**_
+
+Shift right clicking a block using a glowstone dust will make that structure emit light. Doing it again removes this effect.
+
+***
+
 _**Is there a limit to the amount of structures I can place?**_
 
 Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the [Cubic Chunks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2792887-cubic-chunks-mod-almost-infinite-world-height-and) mod, as it increases this limit.
