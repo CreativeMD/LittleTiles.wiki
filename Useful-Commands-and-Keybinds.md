@@ -122,7 +122,7 @@ Rotates structures/slices.
 
 In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. Will also force "Fill Mode" if using any of the tools that can be affected by it.
 
-## Shift alternative while in flight
+## Snap structure to grid
 
 **Keybind:** Shift/Alt 
 
