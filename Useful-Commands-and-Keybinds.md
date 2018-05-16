@@ -110,6 +110,12 @@ Allows you to select how placement works.
 
 Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold shift and then press UP and DOWN arrows.
 
+## Structure Rotation
+
+**Keybind:** Arrow Keys
+
+Rotates structures/slices.
+
 ## Change arrow keys movement/Force Fill Mode
 
 **Keybind:** Ctrl 
