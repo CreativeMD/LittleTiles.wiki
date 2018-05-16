@@ -42,13 +42,13 @@ In these cases, equip the wrench and break the structure in question. Other mods
 
 _**Does redstone work with the doors?**_
 
-Not yet. Redstone support is planned for a future release. In the meantime, there's a command called _/lt-open_ that can be used via command block. More information on the Commands section.
+Not yet. Redstone support is planned for a future release. In the meantime, there's a command called _/lt-open_ that can be used via command block. More information on the [Useful Commands and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Commands-and-Keybinds) section.
 
 ***
 
 _**Is there a limit to the amount of structures I can place?**_
 
-Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the CubicChunks mod, as it increases this limit.
+Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the [Cubic Chunks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2792887-cubic-chunks-mod-almost-infinite-world-height-and) mod, as it increases this limit.
 
 ***
 
@@ -60,6 +60,7 @@ At the moment we can only support two versions at the same time (1.11 and 1.12).
 
 _**Are there any mods that are incompatible with LittleTiles?**_
 
+Yes. Please check the [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility) section for more detail.
 
 ***
 
