@@ -5,5 +5,5 @@
 | Thut's Elevators | X | X | Incompatible | Tiles used for the elevator won't render |
 | Albedo Colored Lights | X | X | Partial | LT structures will be correctly iluminated, but colored lights tiles won't work |
 | Debarked Woods | X | X | Compatible | Works completely, in every log rotation |
-| X | X | X | X | X |
+| Cubic Chunks | 835 | X | X | X |
 | X | X | X | X | X |
