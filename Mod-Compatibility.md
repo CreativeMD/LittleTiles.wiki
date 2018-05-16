@@ -1,9 +1,21 @@
 | Mod Name    | Tested version | LT Version | Compatibility Level             | Description     | Credit |
 | ----------- | ----------- | ----------- | ------------------ | --------------- | ----------------|
-| Chisel | X | X | Almost Compatible | Aside from a few mossy brick variants not coloring correctly, everything rlse works |
-| Chisel & Bits | X | X | Partial | C&B structures can be converted to LT structures |
-| Thut's Elevators | X | X | Incompatible | Tiles used for the elevator won't render |
-| Albedo Colored Lights | X | X | Partial | LT structures will be correctly iluminated, but colored lights tiles won't work |
-| Debarked Woods | X | X | Compatible | Works completely, in every log rotation |
-| Cubic Chunks | 835 | X | X | X |
-| X | X | X | X | X |
+| Chisel | 0.2.0.31 | 1.5.0 pre 97 | Almost Compatible | Aside from a few mossy brick variants not coloring correctly, everything else works | CaptainGame / Kiro |
+| Chisel & Bits | X | 1.5.0 pre 97 | Partial | C&B structures can be converted to LT structures and vice versa, but C | Kiro |
+| Thut's Tech | 6.0.15 | 1.5.0 pre 97 | Incompatible | Tiles used for the elevator won't render | Kiro |
+| Albedo Colored Lights | X | 1.5.0 pre 97 | Partial | LT structures will be correctly iluminated, but colored lights tiles won't work | TacoRedneck / Kiro|
+| Debarked Woods | 1.0.4 | 1.5.0 pre 97 | Compatible | Works completely, in every log rotation | Kiro |
+| Cubic Chunks | 835 | 1.5.0 pre 97 | Compatible? | Works fine for now, needs more testing | Kiro |
+| Pixelmon Reforged | 1.12.2-6.2.3 | 1.5.0 pre 97 | Almost Compatible | Some blocks refuse to be painted, like Inside Wall, Poke Grass, etc |CaptainGame|
+| Advanced Rocketry |  | 1.5.0 pre 97 | Incompatible | Tiles don't render when building into a rocket | TacoRedneck|
+| Walkyrien Warfare |  | 1.5.0 pre 97 | Incompatible | Can't use tiles to make flying machinery |  |
+| Archimides Ships |  | 1.5.0 pre 97 |Incompatible  | Can't use tiles to make flying machinery  | Resuz|
+| Remain in Motion |  | 1.5.0 pre 97 | Compatible | LT structures can be moved |Resuz |
+| Dynamic Trees | 0.7.5b  | 1.5.0 pre 97 |  |  |  |
+| Better Foliage | 2.1.10 | 1.5.0 pre 97 | Almost Compatible | Chiseling a leaf or log block will turn off their respective effects | Kiro |
+| Elevator Mod | 1.4.0 | 1.5.0 pre 97 |  | LT structure can be put on the top of the Elevator mod and you will still be able to teletransport up and down | Kiro |
+| Online Picture Frame| 1.4.17 | 1.5.0 pre 97 | Compatible | Works perfectly | CreativeMD |
+| Optifine| D1 | 1.5.0 pre 97 | Compatible | Works well, just make sure to enable VBO and disable Render Regions | CreativeMD |
+| Carry On |  | 1.5.0 pre 97 |  |  |  |
+| Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | |
+| |  | 1.5.0 pre 97 |  |  | |
