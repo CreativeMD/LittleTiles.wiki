@@ -1,10 +1,10 @@
-# **Little Glove**
+## 1. About
 
 ![](https://i.imgur.com/hPGOJiD.png)
 
 The Little Glove is a very useful tool, used to create shaped LT pieces and replace materials. It replaces the functionality of the hammer in older versions of the mod.
 
-## Controls:
+## 2. Controls:
 
 **Left Click** - Open GUI
 
@@ -14,11 +14,11 @@ The Little Glove is a very useful tool, used to create shaped LT pieces and repl
 
 **[REPLACE MODE] Shift Right Click** - Replaces all of the selected material in a block space
 
-## Modes
+## 3. Modes
 
 There are 3 different modes in the Little Glove
 
-### 1. Pixel Mode
+### 3.1. Pixel Mode
 ![](https://i.imgur.com/nq6uiek.png)
 
 **1-** Change between modes
@@ -41,7 +41,8 @@ There are 3 different modes in the Little Glove
 * In Pixel mode you'll be able to sculpt any rectangular prism shaped tile and give it a custom color.
 
 ![](https://i.imgur.com/jTb4Krt.png)
-### 2. Replace Mode
+
+### 3.2. Replace Mode
 
 * In Replace mode, right clicking will replace the tile you're aiming at with the tile selected in the glove. 
 
@@ -73,7 +74,7 @@ Shift Right Clicking
 ![](https://i.imgur.com/hoYhgSy.png)
 
 
-### 3. Recipe Mode
+### 3.3. Recipe Mode
 
 Allows you to have the Block Pickup (Middle Mouse) functionality of Creative mode in Survival mode.
 
