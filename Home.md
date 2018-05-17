@@ -8,7 +8,6 @@ The following pages are still incomplete. Please be patient until they are finis
 
     Tools
 
-     Little Chisel
      Little Container
      Little Hammer
      Little Liquids
