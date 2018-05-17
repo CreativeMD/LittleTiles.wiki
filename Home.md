@@ -6,8 +6,6 @@ Discord: https://discord.gg/KhrGPF
 
 The following pages are still incomplete. Please be patient until they are finished:
 
-    Crafting Recipes
-
     Tools
 
      Little Chisel
