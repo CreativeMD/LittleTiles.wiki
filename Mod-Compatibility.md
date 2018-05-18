@@ -32,5 +32,5 @@
 | Online Picture Frame| 1.4.17 | 1.5.0 pre 97 | Compatible | Works perfectly | CreativeMD |
 | Optifine| D1 | 1.5.0 pre 97 | Compatible | Works well, just make sure to enable VBO and disable Render Regions | CreativeMD |
 | Carry On |  | 1.5.0 pre 97 |  |  | MineCrak / Kiro |
-| Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | |
+| Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | Kiro / Resuz |
 | |  | 1.5.0 pre 97 |  |  | |
