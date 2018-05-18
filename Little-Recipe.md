@@ -3,41 +3,24 @@
 ![](https://i.imgur.com/Au2OS41.png)
 
 # Table of Contents
-[1. Using it](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#1-using-it)
-
-[2. The GUI](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#2-the-gui)
-
-[3. Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)
-
-[3.1. None](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#31-none)
-
-[3.2. Fixed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#32-fixed)
-
-[3.3. Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#33-chair)
-
-[3.3.1. Setting up a Simple Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#331-how-to-set-up-a-simple-chair)
-
-[3.3.2. Setting up a Covered Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#332-setting-up-a-covered-chair)
-
-[3.4. Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#34-door)
-
-[3.5. Sliding Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#35-sliding-door)
-
-[3.6. Ladder](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#36-ladder)
-
-[3.6.1. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#361-setting-up)
-
-[3.7. Bed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#37-bed)
-
-[3.7.1. Direction Setting](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#371-direction-setting)
-
-[3.7.2. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#372-setting-up)
-
-[3.8. Storage](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#38-storage)
-
-[3.9. Noclip](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#39-noclip)
-
-[3.9.1. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#391-setting-up)
+1. [Using it](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#1-using-it)  
+2. [The GUI](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#2-the-gui)  
+3. [Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)  
+&nbsp;&nbsp;3.1. [None](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#31-none)  
+&nbsp;&nbsp;3.2. [Fixed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#32-fixed)  
+&nbsp;&nbsp;3.3. [Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#33-chair)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1. [Setting up a Simple Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#331-how-to-set-up-a-simple-chair)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.2. [Setting up a Covered Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#332-setting-up-a-covered-chair)  
+&nbsp;&nbsp;3.4. [Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#34-door)  
+&nbsp;&nbsp;3.5. [Sliding Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#35-sliding-door)  
+&nbsp;&nbsp;3.6. [Ladder](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#36-ladder)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.6.1. [Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#361-setting-up)  
+&nbsp;&nbsp;3.7. [Bed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#37-bed)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.7.1. [Direction Setting](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#371-direction-setting)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.7.2. [Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#372-setting-up)  
+&nbsp;&nbsp;3.8. [Storage](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#38-storage)  
+&nbsp;&nbsp;3.9. [Noclip](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#39-noclip)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.9.1. [Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#391-setting-up)  
                     
 # 1. Using it
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
