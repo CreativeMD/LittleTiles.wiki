@@ -9,17 +9,35 @@
 
 [3. Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)
 
-[3.1. None]
+[3.1. None](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#31-none)
 
-[3.2. Fixed]
+[3.2. Fixed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#32-fixed)
 
-[3.3. Chair]
+[3.3. Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#33-chair)
 
-[3.3.1. Chair]
+[3.3.1. Setting up a Simple Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#331-how-to-set-up-a-simple-chair)
 
-[3.3.2. Chair]
+[3.3.2. Setting up a Covered Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#332-setting-up-a-covered-chair)
 
-[3.4. Door]   
+[3.4. Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#34-door)
+
+[3.5. Sliding Door](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#35-sliding-door)
+
+[3.6. Ladder](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#36-ladder)
+
+[3.6.1. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#361-setting-up)
+
+[3.7. Bed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#37-bed)
+
+[3.7.1. Direction Setting](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#371-direction-setting)
+
+[3.7.2. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#372-setting-up)
+
+[3.8. Storage](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#38-storage)
+
+[3.9. Noclip](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#39-noclip)
+
+[3.9.1. Setting Up](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#391-setting-up)
                     
 # 1. Using it
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
