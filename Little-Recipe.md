@@ -2,7 +2,25 @@
 
 ![](https://i.imgur.com/Au2OS41.png)
 
-                        
+# Table of Contents
+[1. Using it](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#1-using-it)
+
+[2. The GUI](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#2-the-gui)
+
+[3. Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)
+
+[3.1. None]
+
+[3.2. Fixed]
+
+[3.3. Chair]
+
+[3.3.1. Chair]
+
+[3.3.2. Chair]
+
+[3.4. Door]   
+                    
 # 1. Using it
 The _Little Recipe_ is used to combine every tile in a selected rectangular area into a single structure, stored in a single item. After the structure is saved in the recipe, it can be given a variety of functionalities.
 
@@ -45,7 +63,7 @@ The sitting position will be the tallest tile in the center of the structure. Fo
 
 ![2018-04-28_17 08 40](https://user-images.githubusercontent.com/29471180/39400842-7b3075fa-4b0e-11e8-8045-cee6dbdeb201.png)
 
-### 3.3.1 How to set up a simple chair:
+### 3.3.1 Setting up a Simple Chair:
 
 **1-** First we need to build a chair, put it into a recipe and select the Chair type;
 
@@ -59,7 +77,7 @@ The sitting position will be the tallest tile in the center of the structure. Fo
 
 ![chair using](https://user-images.githubusercontent.com/29471180/39400809-c26e47ea-4b0d-11e8-9aa1-c2dae7856d8f.gif)
 
-### 3.3.2 Setting up a covered chair
+### 3.3.2 Setting up a Covered Chair
 
 ![2018-04-28_17 31 54](https://user-images.githubusercontent.com/29471180/39400857-ec6b32be-4b0e-11e8-92ec-e7df832c471f.png)
 
