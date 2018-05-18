@@ -17,7 +17,7 @@
 | ----------- | ----------- | ----------- | ------------------ | --------------- | ----------------|
 | Chisel | 0.2.0.31 | 1.5.0 pre 97 | Almost Compatible | Aside from a few mossy brick variants not coloring correctly, everything else works | CaptainGame / Kiro |
 | Chisel & Bits | X | 1.5.0 pre 97 | Partial | C&B structures can be converted to LT structures and vice versa, but C | Kiro |
-| Thut's Tech | 6.0.15 | 1.5.0 pre 97 | Incompatible | Tiles used for the elevator won't render | Kiro |
+| Thut's Tech | 6.0.15 | 1.5.0 pre 97 | Incompatible | Tiles used for the elevator won't render | Kiro / Dushess |
 | Albedo Colored Lights | 1.1.1 | 1.5.0 pre 97 | Partial | LT structures will be correctly iluminated, but colored lights tiles won't work | TacoRedneck / Kiro / Resuz|
 | Debarked Woods | 1.0.4 | 1.5.0 pre 97 | Compatible | Works completely, in every log rotation | Kiro |
 | Cubic Chunks | 835 | 1.5.0 pre 97 | Compatible? | Works fine for now, needs more testing | Kiro |
