@@ -25,7 +25,7 @@
 | Advanced Rocketry |  | 1.5.0 pre 97 | Incompatible | Tiles don't render when building into a rocket | TacoRedneck|
 | Walkyrien Warfare |  | 1.5.0 pre 97 | Incompatible | Can't use tiles to make flying machinery |  |
 | Archimides Ships |  | 1.5.0 pre 97 |Incompatible  | Can't use tiles to make flying machinery  | Resuz|
-| Remain in Motion |  | 1.5.0 pre 97 | Compatible | LT structures can be moved |Resuz |
+| Remain in Motion | 2.8.9 |  | Partial | LT structures can be moved, but there are problems with rotation |Resuz |
 | Dynamic Trees | 0.7.5b  | 1.5.0 pre 97 | Incompatible |  |  |
 | Better Foliage | 2.1.10 | 1.5.0 pre 97 | Almost Compatible | Chiseling a leaf or log block will turn off their respective effects | Kiro |
 | OpenBlocks Elevator| 1.4.0 | 1.5.0 pre 97 |  | LT structure can be put on the top of the Elevator mod and you will still be able to teleport the player up and down | Kiro |
