@@ -126,4 +126,4 @@ In Mark Mode and in the door axis selection, allows you to move one block at a t
 
 **Keybind:** Sneak Key (Default to Shift)/Alt 
 
-Holding Sneak allows you to set the block to the MC grid. While flying, the shift functionality is transferred to the Alt Key.
+Holding Sneak allows you to set the block to the MC grid. While flying, the sneak functionality is transferred to the Alt Key.
