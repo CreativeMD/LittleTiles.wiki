@@ -108,7 +108,7 @@ Allows you to select how placement works.
 
 **Keybind:** M
 
-Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold shift and then press UP and DOWN arrows.
+Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold sneak (or alt while flying) and then press UP and DOWN arrows.
 
 ## Structure Rotation
 
@@ -124,6 +124,6 @@ In Mark Mode and in the door axis selection, allows you to move one block at a t
 
 ## Snap structure to grid
 
-**Keybind:** Shift/Alt 
+**Keybind:** Sneak Key (Default to Shift)/Alt 
 
-Holding Shift allows you to set the block to the MC grid. While flying, the shift functionality is transferred to the Alt Key.
+Holding Sneak allows you to set the block to the MC grid. While flying, the shift functionality is transferred to the Alt Key.
