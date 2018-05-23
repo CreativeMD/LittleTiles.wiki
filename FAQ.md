@@ -17,6 +17,12 @@ First of all, make sure you tried the solutions presented on the question above.
 
 ***
 
+_**All blocks become black if I try to paint them. How do I fix this?**_
+
+Enable Smooth Lighting.
+
+***
+
 _**I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?**_
 
 Most likely something is blocking the door. In order of the door to work, the space the door would occupy in the open and closed states needs to be vacant.
