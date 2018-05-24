@@ -27,6 +27,7 @@
 | Archimides Ships |  | |Incompatible  | Can't use tiles to make flying machinery  | Resuz|
 | Remain in Motion | 2.8.9 | 1.2.0 | Partial | LT structures can be moved, but there are problems with rotation |Resuz |
 | Dynamic Trees | 0.7.5b  | 1.5.0 pre 97 | Incompatible | Can't chisel natural log. Needs to be harvested first |  |
+| Dynamic Trees | 0.7.4 | 1.5.0 pre 97 (1.11) | Crash |  | Dushess|
 | Better Foliage | 2.1.10 | 1.5.0 pre 97 | Almost Compatible | Chiseling a leaf or log block will turn off their respective effects | Kiro |
 | OpenBlocks Elevator| 1.4.0 | 1.5.0 pre 97 | Incompatible  | LT structure can be put on the top of the Elevator mod and you will still be able to teleport the player up and down | Kiro |
 | Online Picture Frame| 1.4.17 | 1.5.0 pre 97 | Compatible | Works perfectly | CreativeMD |
