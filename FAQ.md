@@ -13,7 +13,7 @@ There are multiple reasons as to why this could be happening:
 
 _**Every LittleTiles structure I make is invisible. How can I fix this?**_
 
-First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Disable Render Regions and Enable VBOs.
+First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Disable Render Regions, Enable VBOs and set Mipmap level to at least 1.
 
 ***
 
@@ -26,6 +26,12 @@ Enable Smooth Lighting.
 _**I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?**_
 
 Most likely something is blocking the door. In order of the door to work, the space the door would occupy in the open and closed states needs to be vacant.
+
+***
+
+_**I'm getting a "Not enough space for material" when I try to hammer a block.**_
+
+In survival, you need a Little Container to store the bits you hammered. If you don't have one, or don't have enough space in one, then this message appears.
 
 ***
 
