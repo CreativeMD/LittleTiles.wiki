@@ -4,7 +4,7 @@
 * [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
 * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
-
+* [Survival Mode](https://github.com/CreativeMD/LittleTiles/wiki/Survival-Mode)
 * Tools
   * [Little Chisel](https://github.com/CreativeMD/LittleTiles/wiki/Little-Chisel)
   * [Little Container](https://github.com/CreativeMD/LittleTiles/wiki/Little-Container)
