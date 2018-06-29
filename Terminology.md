@@ -28,4 +28,4 @@ Structures are any object created with LT, let it be a furniture, wall, decorati
 
 ## Pixel
 
-When we refere to a Pixel, where are referering to the minimum size possible in a specific grid. So a 16 grid pixel would be equivalent to 4 32 grid pixels.
+When we refere to a Pixel, we are referering to the minimum size possible in a specific grid. So a 16 grid pixel would be equivalent to 4 32 grid pixels.
