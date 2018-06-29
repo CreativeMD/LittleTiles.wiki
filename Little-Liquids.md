@@ -1,10 +1,12 @@
-Little Tiles provides two different sources of liquid that can be cut into tiles or placed with a Little Chisel.
+# About
 
-The Lava Block:
+Little Tiles provides two different sources of liquid that can be cut into tiles or placed with a Little Chisel. Both of those liquids keep their vanilla counterpart properties when chiseled, so you swim in water and burn in lava.
+
+### The Lava Block:
 
 ![](https://i.imgur.com/Q3lf5LU.png)
 
-And the Water Block:
+### The Water Block:
 
 ![](https://i.imgur.com/DITGjQE.png)
 
