@@ -15,6 +15,10 @@ A tile can only be a a rectangular prism shape. If you make, for example, a L sh
 
 Gridsizes refer to the amount of times a vanilla block is divided when chiseling, as well as the amount of pixels you can fit inside a single vanilla block space. A grid size of 16 means you can fit up to 16x16x16 pixels, a total of 4096 pixels. A grid of 32 means you can have up to 32x32x32 pixels, a total of 32768.
 
+A smaller grid size will allow for more detail, but could potentialy cost more performance wise, since you can have more tiles in the same block space.
+
+Combining two structures of different grid sizes in the same block space is possible, but the entire block space will always adopt the smaller gridsize (unless it's possible to combine the tiles with the Wrench).
+
 ## Structure
 
 Structures are any object created with LT, let it be a furniture, wall, decoration, statue, etc. It may refer to a single block piece or a multiple block piece created via a Recipe.
