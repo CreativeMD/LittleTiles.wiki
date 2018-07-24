@@ -3,6 +3,7 @@
 * [Terminology](https://github.com/CreativeMD/LittleTiles/wiki/Terminology)
 * [Useful Commands and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Commands-and-Keybinds)
 * [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
+* [Interactions with other Mods](https://github.com/CreativeMD/LittleTiles/wiki/Interactions-with-other-Mods)
 * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
 * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
 * [Survival Mode](https://github.com/CreativeMD/LittleTiles/wiki/Survival-Mode)
