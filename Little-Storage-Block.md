@@ -74,6 +74,6 @@ SS = Number of Storage Slots
 
 Tiles= Amount of tiles put, considering the grid used. A full vanilla block in grid 16 is 16x16x16, or 4096 tiles, which means the maximum amount of slots that can be stored in one block space is 64, 10 more than a vanilla double chest.
 
-**NOTE: Currently there is a bug where increasing the grid size allows for absurd amount of slots. This is a bug and it'll be fixed in a future update. We advise not to use storage blocks in grid bigger than 16 because the Storage Structure may break when this bug is fixed.**
+**NOTE: Currently there is a bug where increasing the grid size allows for absurd amount of slots. This is a bug and it'll be fixed in a future update (pre100). We advise not to use storage blocks in grid bigger than 16 because the Storage Structure may break when this bug is fixed.**
 
 ## 3.3. Tips and tricks
