@@ -127,3 +127,13 @@ In Mark Mode and in the door axis selection, allows you to move one block at a t
 **Keybind:** Sneak Key (Default to Shift)/Alt 
 
 Holding Sneak allows you to set the block to the MC grid. While flying, the sneak functionality is transferred to the Alt Key.
+
+# Useful features
+
+## Flowing Water Block
+
+You can turn the default Water Block from LT into flowing water by right clicking it with a empty bucket. You can turn the flow in any direction and it'll actually act like flowing water, moving water and players.
+
+## Light Emitting Structures
+
+By default, structures that contains a block that emit light (like Glowstone or Sea Lantern) will always emit light. But, you can make every structure glow, even if it doesn't have a light block, by Sneak+Right Clicking with glowstone dust.
