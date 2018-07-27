@@ -1,7 +1,7 @@
 * [Home](https://github.com/CreativeMD/LittleTiles/wiki)
 * [Frequently Asked Questions](https://github.com/CreativeMD/LittleTiles/wiki/FAQ)
 * [Terminology](https://github.com/CreativeMD/LittleTiles/wiki/Terminology)
-* [Useful Commands and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Commands-and-Keybinds)
+* [Useful Features](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Features)
 * [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 * [Interactions with other Mods](https://github.com/CreativeMD/LittleTiles/wiki/Interactions-with-other-Mods)
 * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
