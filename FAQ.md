@@ -15,6 +15,8 @@ _**Every LittleTiles structure I make is invisible. How can I fix this?**_
 
 First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Disable Render Regions, Enable VBOs and set Mipmap level to at least 1.
 
+If you're using pre100 for 1.12.2 with Optifine, make sure it's the E1 version. Earlier versions no longer works on pre100 and above.
+
 ***
 
 _**All blocks become black if I try to paint them. How do I fix this?**_
