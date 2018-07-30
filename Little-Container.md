@@ -16,18 +16,33 @@ COLOR CALCULATIONS
 Here are the amount of color that you get by putting each dye on the container:
 
 Ink Sac: 7288 0 818 818
+
 Rose Red 2440 0 5948 6178
+
 Cactus Green 5588 2224 0 5562
+
 Cocoa Beans 5558 0 3336 5562
+
 Lapis Lazuli 3500 6114 5442 0
+
 Purple Dye 2088 2888 6164 0
+
 Cyan Dye 3340 6020 1790 0
+
 Light Gray Dye 2968 0 0 0
+
 Gray Dye 6038 0 0 0
+
 Pink Dye 1252 0 3298 2426
+
 Lime Dye 1606 5594 0 6114
+
 Dandelion Yellow 1060 0 552 6642
+
 Light Blue Dye 1412 4230 2872 0
+
 Magenta Dye 1606 398 4834 0
+
 Orange Dye 642 0 3450 5820
+
 Bone Meal 480 0 0 0
