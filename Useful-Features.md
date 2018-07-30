@@ -118,11 +118,16 @@ Rotates structures/slices.
 
 ## Change arrow keys movement/Force Fill Mode
 
+![ctrl mark mode](https://user-images.githubusercontent.com/29471180/43426207-58e4a9f6-942b-11e8-8ad8-59fe967b8275.gif)
+
 **Keybind:** Ctrl 
 
 In Mark Mode and in the door axis selection, allows you to move one block at a time with the arrow keys, instead of a pixel at a time. Will also force "Fill Mode" if using any of the tools that can be affected by it.
 
 ## Snap structure to grid
+
+![snap to grid](https://user-images.githubusercontent.com/29471180/43426228-69e71d06-942b-11e8-9f90-a50500f359bd.gif)
+
 
 **Keybind:** Sneak Key (Default to Shift)/Alt 
 
@@ -132,8 +137,12 @@ Holding Sneak allows you to set the block to the MC grid. While flying, the snea
 
 ## Flowing Water Block
 
+
+
 You can turn the default Water Block from LT into flowing water by right clicking it with a empty bucket. You can turn the flow in any direction and it'll actually act like flowing water, moving water and players.
 
 ## Light Emitting Structures
+
+![glowstone dust block](https://user-images.githubusercontent.com/29471180/43426292-9cb5a478-942b-11e8-8fe4-a5645e5dc03d.gif)
 
 By default, structures that contains a block that emit light (like Glowstone or Sea Lantern) will always emit light. But, you can make every structure glow, even if it doesn't have a light block, by Sneak+Right Clicking with glowstone dust.
