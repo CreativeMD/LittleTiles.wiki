@@ -35,3 +35,4 @@ Right Clicking with a empty bucket will change the flow direction.
 
 Functions exactly like the Water Block, but, considering it's white texture, can be painted in almost any color.
 
+![white water color compare](https://user-images.githubusercontent.com/29471180/43498738-a5ef64e0-951e-11e8-96ee-941b00e4a099.gif)
