@@ -137,7 +137,7 @@ Holding Sneak allows you to set the block to the MC grid. While flying, the snea
 
 ## Flowing Water Block
 
-
+![flowing water](https://user-images.githubusercontent.com/29471180/43498568-e73f5f1e-951d-11e8-8681-3013b28eaea6.gif)
 
 You can turn the default Water Block from LT into flowing water by right clicking it with a empty bucket. You can turn the flow in any direction and it'll actually act like flowing water, moving water and players.
 
