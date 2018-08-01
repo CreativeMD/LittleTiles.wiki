@@ -5,7 +5,7 @@ These blocks act as a solid block when placed normally, but when Chiseled (as a 
 
 ![liquid properties survival](https://user-images.githubusercontent.com/29471180/43426696-fb156f98-942c-11e8-996d-dabb319b1fba.gif)
 
-Depending on the color the water is painted, it will have a proper tint white underwater.
+Depending on the color the water is painted, it will have a proper tint while underwater.
 
 
 
@@ -26,6 +26,8 @@ Works the same as lava. Will burn if touched, regardless of structure size.
 ![2018-07-30_18 40 35](https://user-images.githubusercontent.com/29471180/43426540-5d2a9f56-942c-11e8-8fd4-656d7fa50348.png)
 
 Function as Water when used as a structure. Underwater color will vary depending on painted color. Will not mix with Vanilla Water (there will be visible seams).
+
+Right Clicking with a empty bucket will change the flow direction.
 
 ### White Water Block
 
