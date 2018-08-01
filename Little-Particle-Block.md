@@ -17,7 +17,10 @@ For a general look into the Particle block, check out CreativeMD's (slightly out
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ack5-zm8Yyw/0.jpg)](https://www.youtube.com/watch?v=Ack5-zm8Yyw)
 
-The particle block takes the grid size of the block you place it in. Placing it in, say, a candle made of grid size 16 will result in a particle block with grid size 16. If making a candle using 32 grid, placing the particle block will result in it being 32 grid. If you wish to place a 32 grid particle block into a 16 grid structure, you'll have to make said structure into a 32 grid structure by either placing a 32 grid tile or breaking a piece of the structure to force the change.
+To place the particle block in different grids you'll need to place it then use shift middle click to pick it up with the Little Chisel. Then select the grid size you wish to use and place the Particle Block using the Little Chisel. For survival you'll still need to have Particle Blocks in your Little Container.
+
+![particle block grid](https://user-images.githubusercontent.com/29471180/43498272-9b5ced92-951c-11e8-801c-cc25b36fd051.gif)
+
 
 ## 1. The GUI
 
