@@ -1,5 +1,9 @@
 # About
 
+
+![liquid properties](https://user-images.githubusercontent.com/29471180/43499047-124ed1f6-9520-11e8-80e8-a8685e8f231a.gif)
+
+
 Little Tiles provides two different sources of liquid that can be cut into tiles or placed with a Little Chisel. Both of those liquids keep their vanilla counterpart properties when chiseled, so you can swim in water and burn in lava.
 These blocks act as a solid block when placed normally, but when Chiseled (as a LT structure) they are liquid. 
 
