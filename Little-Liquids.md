@@ -1,17 +1,18 @@
 # About
 
+Little Tiles provides two different sources of liquid that can be cut into tiles or placed with a Little Chisel. Depending on the color the water is painted, it will have a proper tint while underwater.
 
 ![liquid properties](https://user-images.githubusercontent.com/29471180/43499047-124ed1f6-9520-11e8-80e8-a8685e8f231a.gif)
 
-
-Little Tiles provides two different sources of liquid that can be cut into tiles or placed with a Little Chisel. Both of those liquids keep their vanilla counterpart properties when chiseled, so you can swim in water and burn in lava.
-These blocks act as a solid block when placed normally, but when Chiseled (as a LT structure) they are liquid. 
+While in survival, water will drain your breath gauge while lava will hurt and burn you.
 
 ![liquid properties survival](https://user-images.githubusercontent.com/29471180/43426696-fb156f98-942c-11e8-996d-dabb319b1fba.gif)
 
-Depending on the color the water is painted, it will have a proper tint while underwater.
+All three blocks act as solid when placed, but become liquid when chiseled or painted.
 
+![liquid state](https://user-images.githubusercontent.com/29471180/43658251-b957c498-972e-11e8-921b-a012a1b855d1.gif)
 
+You can control the flow of the liquid as is stated [here](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Features#flowing-water-block).
 
 ### Lava Block:
 
