@@ -1,17 +1,31 @@
 ![](https://i.imgur.com/kfAzQpA.png)
 
+# About
+
 The Little Container is used to store the excess tiles that accumulate when working with the mod. As you cut a block or structure with the Little Hammer or other means, the tiles will be put inside the bag to keep them out of the player's inventory. Full blocks can also be placed into the bag manually so the Little Chisel can use them as well. 
 
-![](https://i.imgur.com/NBqp6Me.png)
+## GUI
 
-The top left box is the Bag's inventory.
+![2018-07-30_16 54 54](https://user-images.githubusercontent.com/29471180/43656405-ad911070-9728-11e8-86c0-5b6674b28969.png)
 
-The top right box is the port for placing tiles or blocks into the bag.
+**1.** Container Inventory - it has 24 slots, each can hold a maximum of 64;
 
-The bottom box is the player inventory. 
+**2.** Input Slot;
+
+**3.** Color Amount (Black, Cyan, Magenta, Yellow);
+
+## How to use
+
+### Putting Materials
+
+![little container put material](https://user-images.githubusercontent.com/29471180/43656644-7787ba0a-9729-11e8-8d44-b2cc7a7a7220.gif)
+
+### Removing Materials
 
 
-COLOR CALCULATIONS
+### Materials Drainage
+
+## Color Calculations
 
 Here are the amount of color that you get by putting each dye on the container:
 
