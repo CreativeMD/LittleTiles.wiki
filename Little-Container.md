@@ -15,7 +15,7 @@ COLOR CALCULATIONS
 
 Here are the amount of color that you get by putting each dye on the container:
 
-| Dye Type    | Black Value | Red Value | Green Value | Blue Value     | 
+| Dye Type    | Black Value | Cyan Value | Magenta Value | Yellow Value     | 
 | ----------- | ----------- | ----------- | ------------------ | --------------- | 
 | Ink Sac | 7288 | 0 | 818 | 818 | 
 | Rose Red | 2440 | 0 | 5948 | 6178 | 
