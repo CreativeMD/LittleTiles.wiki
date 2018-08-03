@@ -1,6 +1,8 @@
-**[WIP - Images and Gifs are going to be added as well]**
+![WIP](https://user-images.githubusercontent.com/29471180/39798048-47525ca6-5335-11e8-831e-44512823da40.png)
 
-Here will be located all information regarding the Door and Sliding Door functions of the Little Recipe.
+# This post is super WIP. Information is incomplete and images are still being edited. 
+
+***
 
 # 1. About
 
