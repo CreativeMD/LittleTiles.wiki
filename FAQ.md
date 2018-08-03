@@ -17,6 +17,13 @@ First of all, make sure you tried the solutions presented on the question above.
 
 If you're using pre100 for 1.12.2 with Optifine, make sure it's the E1 version. Earlier versions no longer works on pre100 and above.
 
+
+***
+
+_**All blocks become invisible if I try to paint them. How do I fix this?**_
+
+Make sure the alpha value (the last color slider) is not set to 0.
+
 ***
 
 _**All blocks become black if I try to paint them. How do I fix this?**_
