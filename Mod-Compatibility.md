@@ -39,7 +39,7 @@
 | Optifine| E1 | 1.5.0 pre 100 | Compatible |  | Kiro / CreativeMD |
 | Carry On |  | 1.5.0 pre 97 |  |  | MineCrak / Kiro |
 | Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | Kiro / Resuz |
-|Replay Mod | 2.13 | 1.5.0 pre100 | Compatible |  | Resuz |
+|Replay Mod | 2.13 | 1.5.0 pre100 | Almost Compatible | Doors don't render during animation | Resuz |
 |Replay Mod | 2.12 | 1.5.0 pre 83 | Almost Compatible | LT Structures render normally, but sliding doors don't render during animation. GUI may also appear during replay| Resuz |
 |Replay Mod | 2.0.1 | 1.2.0 | Compatible |  | Resuz |
 | |  | 1.5.0 pre 97 |  |  | |
