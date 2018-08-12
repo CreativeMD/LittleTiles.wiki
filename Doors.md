@@ -96,6 +96,44 @@ This represents the door you're making. In this case, it's viewed from the upper
 
 ## 2.2 Sliding Door
 
+### 2.1.1. Structure Type 
+Allows you to select the type of Structure.  
+### 2.1.2. Slide Direction
+Allows you to change the direction the door will slide to. There are six options: Up, Down, North, South, West and East.
+
+**UP**
+
+**DOWN**
+
+**NORTH**
+
+**SOUTH**
+
+**WEST**
+
+**EAST**
+
+
+### 2.1.5. Movement Distance
+Allows you to set how much the door will move.
+
+
+
+### 2.1.4. Reset View 
+Same as the rotating door.
+### 2.1.5. Change View
+Same as the rotating door.
+### 2.1.6. Flip View 
+Same as the rotating door.
+### 2.1.7. Preview Window
+Allows you to select the type of Structure.  
+
+
+
+### 2.1.8. Duration 
+Allows you to set the duration of the door animation.    
+### 2.1.9. Save Settings 
+Allows you to save the changes made in your door.    
 
 # 3. Setting Up
 
@@ -115,7 +153,7 @@ Here's how to make a basic door:
 
 ![door recipe craft](https://user-images.githubusercontent.com/29471180/40274772-e84f2656-5bb5-11e8-97f5-6dc639a7cd78.gif)
 
-
+This method is the same for both rotating and sliding doors. All that changes are the settings described in the GUI section.
 
 # 4. Tips and Tricks
 
