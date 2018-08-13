@@ -1,9 +1,3 @@
-![WIP](https://user-images.githubusercontent.com/29471180/39798048-47525ca6-5335-11e8-831e-44512823da40.png)
-
-# This post is super WIP. Information is incomplete and images are still being edited. 
-
-***
-
 # 1. About
 
 _Door_ and _Sliding Door_ are Structure types for the Little Recipe. With these function it's possible to not only create door, but all kinds of rotating and sliding structures. Comparing to Minecraft doors, there are a few advantages:
