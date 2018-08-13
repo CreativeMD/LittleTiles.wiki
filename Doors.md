@@ -96,6 +96,8 @@ This represents the door you're making. In this case, it's viewed from the upper
 
 ## 2.2 Sliding Door
 
+![2018-08-12_19 59 30](https://user-images.githubusercontent.com/29471180/44007457-1fb0e1cc-9e6c-11e8-9af3-e7b4cfc2fe7e.png)
+
 ### 2.1.1. Structure Type 
 Allows you to select the type of Structure.  
 ### 2.1.2. Slide Direction
@@ -103,35 +105,50 @@ Allows you to change the direction the door will slide to. There are six options
 
 **UP**
 
+![door up](https://user-images.githubusercontent.com/29471180/44007460-263960aa-9e6c-11e8-8575-e07782cfcf20.gif)
+
 **DOWN**
+
+![door down](https://user-images.githubusercontent.com/29471180/44007461-2743f884-9e6c-11e8-8d82-ee893a4f9d42.gif)
 
 **NORTH**
 
+![door north](https://user-images.githubusercontent.com/29471180/44007462-283b16b4-9e6c-11e8-86e7-f699c39e034b.gif)
+
 **SOUTH**
+
+![door south](https://user-images.githubusercontent.com/29471180/44007463-291c3784-9e6c-11e8-9258-1a8d1e70bdd3.gif)
 
 **WEST**
 
+![door west](https://user-images.githubusercontent.com/29471180/44007464-2a93a020-9e6c-11e8-96f9-7fa0b2da37a4.gif)
+
 **EAST**
 
+![door east](https://user-images.githubusercontent.com/29471180/44007465-2b9bb322-9e6c-11e8-8074-1e974465105e.gif)
 
 ### 2.1.5. Movement Distance
-Allows you to set how much the door will move.
+Allows you to set how much the door will move. The following gif shows the difference between distances of 32, 16 and 8 pixels. 
 
+![door distance](https://user-images.githubusercontent.com/29471180/44007459-23cded86-9e6c-11e8-8295-c29c8e4bc7df.gif)
 
+Note that this distance is relative to the grid the door is made of: if the door is 32 grid, a setting of 32 would move it one block, the equivalent of a setting of 16 for a 16 grid door. Also, the animation speed is the same regardless of distance.
 
 ### 2.1.4. Reset View 
 Same as the rotating door.
+
 ### 2.1.5. Change View
 Same as the rotating door.
+
 ### 2.1.6. Flip View 
 Same as the rotating door.
+
 ### 2.1.7. Preview Window
-Allows you to select the type of Structure.  
-
-
+Previews the door on a top down view.
 
 ### 2.1.8. Duration 
 Allows you to set the duration of the door animation.    
+
 ### 2.1.9. Save Settings 
 Allows you to save the changes made in your door.    
 
