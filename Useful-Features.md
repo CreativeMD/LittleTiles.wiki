@@ -110,6 +110,23 @@ Allows you to select how placement works.
 
 Enter Mark Mode. In Mark Mode, you can fixate a preview of the Structure you're holding and movie it with the arrow keys. To move up and down, hold sneak (or alt while flying) and then press UP and DOWN arrows.
 
+## Enhanced Mark Mode
+
+**Keybind:** Ctrl + M while on Mark Mode
+
+### Low Res Mode Toggle (Available for Tools and Structures)
+
+Toggles Low Resolution Mode on/off.
+
+![enhanced mark mode low res](https://user-images.githubusercontent.com/29471180/44106392-ea8b88c0-9fca-11e8-97ab-6c0ef76d2d7e.gif)
+
+### Switch Position (Available for Tools)
+
+Allows you to switch the selection point that is moved in Markmode.
+
+![enhanced mark switch pos](https://user-images.githubusercontent.com/29471180/44106457-20975d9a-9fcb-11e8-9782-45c854294b94.gif)
+
+
 ## Structure Rotation
 
 **Keybind:** Arrow Keys
