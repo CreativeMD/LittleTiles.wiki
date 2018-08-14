@@ -1,12 +1,22 @@
-## List of Questions
+## List of Problems
 
-[Using it](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#1-using-it)  
-[The GUI](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#2-the-gui)  
-[Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)  
-[None](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#31-none)  
-[Fixed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#32-fixed)  
-[Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#33-chair)  
-[Setting up a Simple Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#331-how-to-set-up-a-simple-chair)  
+[I installed Little Tiles but the game is crashing](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#i-installed-the-littletiles-mod-but-minecraft-is-crashing)  
+[Every LittleTiles structure I make is invisible](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#every-littletiles-structure-i-make-is-invisible-how-can-i-fix-this)  
+[All blocks become invisible when painted.](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#all-blocks-become-invisible-if-i-try-to-paint-them-how-do-i-fix-this)  
+[All blocks become black when painted](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#all-blocks-become-black-if-i-try-to-paint-them-how-do-i-fix-this)  
+[I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#i-created-a-door-but-it-wont-open-im-right-clicking-but-nothing-is-happening-why-is-that)  
+[I'm getting a "Not enough space for material" when I try to hammer a block.](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#im-getting-a-not-enough-space-for-material-when-i-try-to-hammer-a-block)  
+[What happens if I use a mod block (like from the Chisel mod) in a LT Structure and later delete that mod? Will my LT Structure disappear?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#what-happens-if-i-use-a-mod-block-like-from-the-chisel-mod-in-a-lt-structure-and-later-delete-that-mod-will-my-lt-structure-disappear)  
+[What if I change the resource pack then?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#what-if-i-change-the-resource-pack-then)  
+["Structure not Loaded" message](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#im-trying-to-break-something-but-it-says-structure-not-loaded-and-wont-allow-me-to-break-it-what-do-i-do)  
+[Does redstone work with doors?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#does-redstone-work-with-the-doors)  
+[Do tiles maintain certain block characteristics?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#do-tiles-maintain-certain-block-characteristics)  
+[Is there any way to make a structure emit light without using a light emiting block? ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-any-way-to-make-a-structure-emit-light-without-using-a-light-emiting-block)  
+[Is there a limit to the amount of structures I can place?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-a-limit-to-the-amount-of-structures-i-can-place)  
+[Can you port newer features back to 1.7.10/1.8.9/1.10.2?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#can-you-port-newer-features-back-to-17101891102)  
+[Are there any mods that are incompatible with LittleTiles?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#are-there-any-mods-that-are-incompatible-with-littletiles)  
+[Is there any place where I can keep contact with other players that use this mod, or the mod author himself?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-any-place-where-i-can-keep-contact-with-other-players-that-use-this-mod-or-the-mod-author-himself)  
+
 
 
 
