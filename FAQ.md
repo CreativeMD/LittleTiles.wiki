@@ -1,4 +1,17 @@
-_**I installed the LittleTiles mod but Minecraft is crashing.**_
+## List of Questions
+
+[Using it](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#1-using-it)  
+[The GUI](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#2-the-gui)  
+[Types of Structures](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures)  
+[None](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#31-none)  
+[Fixed](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#32-fixed)  
+[Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#33-chair)  
+[Setting up a Simple Chair](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#331-how-to-set-up-a-simple-chair)  
+
+
+
+
+### _**I installed the LittleTiles mod but Minecraft is crashing.**_
 
 There are multiple reasons as to why this could be happening:
 1. CreativeCore is not installed;
@@ -11,7 +24,7 @@ There are multiple reasons as to why this could be happening:
 
 ***
 
-_**Every LittleTiles structure I make is invisible. How can I fix this?**_
+### _**Every LittleTiles structure I make is invisible. How can I fix this?**_
 
 First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Disable Render Regions, Enable VBOs and set Mipmap level to at least 1.
 
@@ -20,84 +33,84 @@ If you're using pre100 for 1.12.2 with Optifine, make sure it's the E1 version. 
 
 ***
 
-_**All blocks become invisible if I try to paint them. How do I fix this?**_
+### _**All blocks become invisible if I try to paint them. How do I fix this?**_
 
 Make sure the alpha value (the last color slider) is not set to 0.
 
 ***
 
-_**All blocks become black if I try to paint them. How do I fix this?**_
+### _**All blocks become black if I try to paint them. How do I fix this?**_
 
 Enable Smooth Lighting.
 
 ***
 
-_**I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?**_
+### _**I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?**_
 
 Most likely something is blocking the door. In order of the door to work, the space the door would occupy in the open and closed states needs to be vacant.
 
 ***
 
-_**I'm getting a "Not enough space for material" when I try to hammer a block.**_
+### _**I'm getting a "Not enough space for material" when I try to hammer a block.**_
 
 In survival, you need a Little Container to store the bits you hammered. If you don't have one, or don't have enough space in one, then this message appears.
 
 ***
 
-_**What happens if I use a mod block (like from the Chisel mod) in a LT Structure and later delete that mod? Will my LT Structure disappear?**_
+### _**What happens if I use a mod block (like from the Chisel mod) in a LT Structure and later delete that mod? Will my LT Structure disappear?**_
 
 No, it won't. For example, let's say you made a table using spruce planks for the legs and a Marble block from Chisel as the surface. Removing the Chisel mod will cause the surface of the table to display a pink/black checkered texture (default missing texture), while the legs will still be spruce.
 
 ***
-_**What if I change the resource pack then?**_
+### _**What if I change the resource pack then?**_
 
 All LT Structures take their textures from the blocks used to build them. If the texture of these blocks changes (via a resource pack) so will the textures on the LT Structure.
 
 ***
 
-_**I'm trying to break something but it says "Structure not Loaded" and won't allow me to break it. What do I do?**_
+### _**I'm trying to break something but it says "Structure not Loaded" and won't allow me to break it. What do I do?**_
 
 In these cases, equip the wrench and break the structure in question. Other mods like WorldEdit also work.
 
 ***
 
-_**Does redstone work with the doors?**_
+### _**Does redstone work with the doors?**_
 
 Not yet. Redstone support is planned for a future release. In the meantime, there's a command called _/lt-open_ that can be used via command block. More information on the [Useful Commands and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Commands-and-Keybinds) section.
 
 ***
 
-_**Do tiles maintain certain block characteristics?**_
+### _**Do tiles maintain certain block characteristics?**_
 
 For the most part, yes. A structure made of glowstone will emit light, a door made of obsidian will be blast resistant and a hanging concrete structures will still release falling powder particle.
 
 ***
 
-_**Is there any way to make a structure emit light without using a light emiting block?**_
+### _**Is there any way to make a structure emit light without using a light emiting block?**_
 
 Shift right clicking a block using a glowstone dust will make that structure emit light. Doing it again removes this effect.
 
 ***
 
-_**Is there a limit to the amount of structures I can place?**_
+### _**Is there a limit to the amount of structures I can place?**_
 
 Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the [Cubic Chunks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2792887-cubic-chunks-mod-almost-infinite-world-height-and) mod, as it increases this limit.
 
 ***
 
-_**Can you port newer features back to 1.7.10/1.8.9/1.10.2**_
+### _**Can you port newer features back to 1.7.10/1.8.9/1.10.2**_
 
 At the moment we can only support two versions at the same time (1.11 and 1.12). Since Creative Team consists only of two people, supporting multiple versions would slow down development of new features, delaying them. New releases of older version will only occur for bug fixes.
 
 ***
 
-_**Are there any mods that are incompatible with LittleTiles?**_
+### _**Are there any mods that are incompatible with LittleTiles?**_
 
 Yes. Please check the [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility) section for more detail.
 
 ***
 
-_**Is there any place where I can keep contact with other players that use this mod, or the mod author himself?**_
+### _**Is there any place where I can keep contact with other players that use this mod, or the mod author himself?**_
 
 Why, yes there is! Join us on [Discord](https://discordapp.com/invite/W9QM3fS)!
 
