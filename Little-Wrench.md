@@ -4,7 +4,6 @@
 
 ***
 
-
 ![](https://i.imgur.com/gFqTTSb.png)
 # Little Wrench
 The Little Wrench is a important tool in LittleTiles. 
@@ -17,7 +16,7 @@ The Wrench has 3 main functions:
 
 1- Combine Blocks that share a Connected Texture
 
-2- Make structures from Recipes
+2- Make structures from Recipes **[As of pre107, this functionality was moved to the new Workbench]**
 
 3- Break glitched blocks
 
