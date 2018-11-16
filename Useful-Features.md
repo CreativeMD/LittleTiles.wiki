@@ -12,7 +12,9 @@ Allows you to export/import creations between worlds, as well as share them with
 
 **Command:** /lt-export
 
-Put a Little Recipe or Advanced Recipe in the first slot and click Export. A text will be generated. Click Copy and then paste this text in a .txt file so you don't lose it.
+Put a Little Recipe or Advanced Recipe in the first slot. A text will be generated. Click Copy and then paste this text in a .txt file so you don't lose it.
+
+Warning: Clicking Export Model will generate a different text that is not usable for the Importer. This text is importing the model as a.json file.
 
 ### Import
 
