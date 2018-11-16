@@ -22,6 +22,4 @@ The Wrench has 3 main functions:
 
 ### Block Combining
 
-### Recipe Crafting
-
 ### Breaking Glitched Blocks
