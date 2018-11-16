@@ -71,3 +71,5 @@ Depending on the size of the selection, the slice could be in different angles:
 You can change the orientation of the slice by using the arrow keys:
 
 ![chisel - slice 3](https://user-images.githubusercontent.com/29471180/39905756-62712c98-54b5-11e8-900e-92cfb4c8f5d6.gif)
+
+At this point in time there are no corner slices and no immediate plans to add them either.
