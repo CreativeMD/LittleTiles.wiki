@@ -12,7 +12,7 @@ Allows you to export/import creations between worlds, as well as share them with
 
 **Command:** /lt-export
 
-Put a Little Recipe in the first slot and click Export. A text will be generated. Click Copy and then paste this text in a .txt file so you don't lose it.
+Put a Little Recipe or Advanced Recipe in the first slot and click Export. A text will be generated. Click Copy and then paste this text in a .txt file so you don't lose it.
 
 ### Import
 
@@ -20,7 +20,7 @@ Put a Little Recipe in the first slot and click Export. A text will be generated
 
 **Command:** /lt-import
 
-Put the text from export and press Paste. This will output a Little Recipe.
+Put a Little Recipe or Advanced Recipe in the first slot then paste the structure text and press Import. This will output the structure inside the recipe type imputed in the first slot.
 
 ## Open Door
 
