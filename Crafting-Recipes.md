@@ -30,17 +30,38 @@
 
 ![miniature recipe](https://user-images.githubusercontent.com/29471180/40195429-d22174b6-59e3-11e8-99c7-68dee59fa721.png)
 
-### Little Paint Brush
+### Little Workbench
 
-**Materials:** 8x Ink Sack, 1x Iron Ingot
+**Materials:** 8x Wooden Planks, 1x Little Wrench
 
-![paint brush](https://user-images.githubusercontent.com/29471180/40195430-d23ef89c-59e3-11e8-98c0-59159d7bf575.png)
+![workbench](https://user-images.githubusercontent.com/29471180/48625966-c89f0b80-e997-11e8-8292-c4ebb2f75ed5.png)
+
+
+### Little Exporter
+
+**Materials:** 4x Iron Ingot, 1x Redstone Dust, 1x Little Recipe, 1x Iron Bars
+
+![exporter](https://user-images.githubusercontent.com/29471180/48625962-c8067500-e997-11e8-9bc7-a710e51efc5f.png)
+
+
+### Little Importer
+
+**Materials:** 4x Iron Ingot, 1x Redstone Dust, 1x Little Recipe, 1x Glass Block
+
+![importer](https://user-images.githubusercontent.com/29471180/48625963-c8067500-e997-11e8-9606-b47f65c976f7.png)
+
 
 ### Little Recipe
 
 **Materials:** 5x Paper
 
 ![recipe](https://user-images.githubusercontent.com/29471180/40195432-d27d426e-59e3-11e8-84fe-89dc612eddf6.png)
+
+### Advanced Recipe
+
+**Materials:** 5x Paper, 4x Redstone Dust
+
+![advanced recipe](https://user-images.githubusercontent.com/29471180/48625961-c8067500-e997-11e8-8341-f0c4ea0b7aa9.png)
 
 ### Little Saw
 
@@ -60,17 +81,29 @@
 
 ### Water Block
 
-**Materials:** 2x Water Block
+**Materials:** 2x Water Buckets
 
 ![water block](https://user-images.githubusercontent.com/29471180/40195435-d2dcd7ce-59e3-11e8-8705-9a69c0d80ce1.png)
 
+### White Water Block
+
+**Materials:** 1x Water Block, 1x Milk Bucket
+
+![white water](https://user-images.githubusercontent.com/29471180/48625965-c89f0b80-e997-11e8-8333-9a2bcce13e87.png)
+
 ### Lava Block
 
-**Materials:** 1x Lava Block
+**Materials:** 1x Lava Bucket
 
 **Materials:** 
 
 ![lava block](https://user-images.githubusercontent.com/29471180/40195425-d19d7530-59e3-11e8-9d02-eac52e1a17ae.png)
+
+### White Lava Block
+
+**Materials:** 1x Lava Block, 1x Milk Bucket
+
+![white lava](https://user-images.githubusercontent.com/29471180/48625964-c89f0b80-e997-11e8-85c6-bf73b1480ef5.png)
 
 ### Storage Block
 
