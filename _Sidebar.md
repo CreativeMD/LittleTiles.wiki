@@ -8,7 +8,7 @@
 * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
 * [Survival Mode](https://github.com/CreativeMD/LittleTiles/wiki/Survival-Mode)
 * Tools
-  * [Little Bag](https://github.com/CreativeMD/LittleTiles/wiki/Little-Container)
+  * [Little Bag](https://github.com/CreativeMD/LittleTiles/wiki/Little-Bag)
   * [Little Chisel](https://github.com/CreativeMD/LittleTiles/wiki/Little-Chisel)
   * [Little Exporter and Little Importer]()
   * [Little Glove](https://github.com/CreativeMD/LittleTiles/wiki/Little-Glove)
