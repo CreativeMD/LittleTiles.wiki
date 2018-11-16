@@ -13,7 +13,7 @@
   * [Little Glove](https://github.com/CreativeMD/LittleTiles/wiki/Little-Glove)
   * [Little Hammer](https://github.com/CreativeMD/LittleTiles/wiki/Little-Hammer)
   * [Little Liquids](https://github.com/CreativeMD/LittleTiles/wiki/Little-Liquids)
-  * [Little Miniature Recipe](https://github.com/CreativeMD/LittleTiles/wiki/Little-Miniature-Recipe)
+  * [Little Miniature Recipe (versions pre111 and below](https://github.com/CreativeMD/LittleTiles/wiki/Little-Miniature-Recipe)
   * [Little Paint Brush](https://github.com/CreativeMD/LittleTiles/wiki/Little-Paint-Brush)
   * [Little Particle Block](https://github.com/CreativeMD/LittleTiles/wiki/Little-Particle-Block)
   * [Little Recipe](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe)
