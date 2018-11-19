@@ -1,13 +1,16 @@
 * [Home](https://github.com/CreativeMD/LittleTiles/wiki)
 * [Frequently Asked Questions](https://github.com/CreativeMD/LittleTiles/wiki/FAQ)
 * [Terminology](https://github.com/CreativeMD/LittleTiles/wiki/Terminology)
-* [Useful Features](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Features)
+* [Useful Commands, Features and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Features)
 * [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 * [Interactions with other Mods](https://github.com/CreativeMD/LittleTiles/wiki/Interactions-with-other-Mods)
 * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
 * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
 * [Survival Mode](https://github.com/CreativeMD/LittleTiles/wiki/Survival-Mode)
-* Tools
+* **USER MADE TUTORIALS**
+  * [The Basics of Little Tiles, by DragonGaming88](https://github.com/CreativeMD/LittleTiles/wiki/The-Basics-of-Little-Tiles,-by-DragonGaming88)
+* **TOOLS**
+  * [Advanced Recipe](https://github.com/CreativeMD/LittleTiles/wiki/Advanced-Recipe)
   * [Little Bag](https://github.com/CreativeMD/LittleTiles/wiki/Little-Bag)
   * [Little Chisel](https://github.com/CreativeMD/LittleTiles/wiki/Little-Chisel)
   * [Little Exporter and Little Importer](https://github.com/CreativeMD/LittleTiles/wiki/Little-Exporter-and-Little-Importer)
@@ -22,8 +25,8 @@
   * [Little Screwdriver](https://github.com/CreativeMD/LittleTiles/wiki/Little-Screwdriver)
   * [Little Storage Block](https://github.com/CreativeMD/LittleTiles/wiki/Little-Storage-Block)
   * [Little Wrench](https://github.com/CreativeMD/LittleTiles/wiki/Little-Wrench)
-  * [Little Workbench]()
+  * [Little Workbench](https://github.com/CreativeMD/LittleTiles/wiki/Little-Workbench)
 
-* Others
+* **OTHERS**
   * [Online Picture Frame](https://github.com/CreativeMD/LittleTiles/wiki/Online-Picture-Frame)
   * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
