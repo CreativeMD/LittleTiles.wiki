@@ -29,5 +29,4 @@
 
 * **OTHERS**
   * [Online Pictureframe](https://github.com/CreativeMD/LittleTiles/wiki/Online-Pictureframe)
-  * [Online Picture Frame](https://github.com/CreativeMD/LittleTiles/wiki/Online-Picture-Frame)
   * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
