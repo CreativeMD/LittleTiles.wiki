@@ -2,7 +2,7 @@ WIP
 
 # About
 
-As the name implies, the Advanced Recipe is a version of the Little Recipe that allows for more functionality. It allows you to include normal blocks and C&B blocks (although they will be converted to LT) and multiple structures into a single recipe, as well as scale the structures up and down.
+As the name implies, the Advanced Recipe is a version of the Little Recipe that allows for more functionality. It allows you to include normal blocks and C&B blocks (although they will be converted to LT) and multiple structures into a single recipe, as well as scale the structures up and down. It also allows you to place whatever is in the recipe directly from it, by holding the recipe and right click where you want to place it.
 
 # GUI
 
