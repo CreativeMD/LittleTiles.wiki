@@ -93,9 +93,9 @@ This represents the door you're making. In this case, it's viewed from the upper
 
 ![2018-08-12_19 59 30](https://user-images.githubusercontent.com/29471180/44007457-1fb0e1cc-9e6c-11e8-9af3-e7b4cfc2fe7e.png)
 
-### 2.1.1. Structure Type 
+### 2.2.1. Structure Type 
 Allows you to select the type of Structure.  
-### 2.1.2. Slide Direction
+### 2.2.2. Slide Direction
 Allows you to change the direction the door will slide to. There are six options: Up, Down, North, South, West and East.
 
 **UP**
@@ -122,29 +122,29 @@ Allows you to change the direction the door will slide to. There are six options
 
 ![door east](https://user-images.githubusercontent.com/29471180/44007465-2b9bb322-9e6c-11e8-8074-1e974465105e.gif)
 
-### 2.1.5. Movement Distance
+### 2.2.3. Movement Distance
 Allows you to set how much the door will move. The following gif shows the difference between distances of 32, 16 and 8 pixels. 
 
 ![door distance](https://user-images.githubusercontent.com/29471180/44007459-23cded86-9e6c-11e8-8295-c29c8e4bc7df.gif)
 
 Note that this distance is relative to the grid the door is made of: if the door is 32 grid, a setting of 32 would move it one block, the equivalent of a setting of 16 for a 16 grid door. Also, the animation speed is the same regardless of distance.
 
-### 2.1.4. Reset View 
+### 2.2.4. Reset View 
 Same as the rotating door.
 
-### 2.1.5. Change View
+### 2.2.5. Change View
 Same as the rotating door.
 
-### 2.1.6. Flip View 
+### 2.2.6. Flip View 
 Same as the rotating door.
 
-### 2.1.7. Preview Window
+### 2.2.7. Preview Window
 Previews the door on a top down view.
 
-### 2.1.8. Duration 
+### 2.2.8. Duration 
 Allows you to set the duration of the door animation.    
 
-### 2.1.9. Save Settings 
+### 2.2.9. Save Settings 
 Allows you to save the changes made in your door.    
 
 # 3. Setting Up
@@ -153,15 +153,15 @@ The set up for both door types is very similar, aside from the settings in the R
 
 Here's how to make a basic door:
 
-1. Make a door using Little Tiles. In this case, we'll be using this simple door:
+3.1. Make a door using Little Tiles. In this case, we'll be using this simple door:
 
 ![2018-05-17_16 43 02](https://user-images.githubusercontent.com/29471180/40274833-8f0219da-5bb7-11e8-8ce5-84106b73dd8b.png)
 
-2. Put the door in a recipe by right clicking on both corners of the door (in our case, the bottom and upper part). Select your preferred settings and click Save:
+3.2. Put the door in a recipe by right clicking on both corners of the door (in our case, the bottom and upper part). Select your preferred settings and click Save:
 
 ![door recipe](https://user-images.githubusercontent.com/29471180/40274769-ddcad716-5bb5-11e8-9aac-2667ea8f3a13.gif)
 
-3. Now, using the Wrench, extract the door from the recipe. 
+3.3. Now, using the Wrench, extract the door from the recipe. 
 
 ![door recipe craft](https://user-images.githubusercontent.com/29471180/40274772-e84f2656-5bb5-11e8-97f5-6dc639a7cd78.gif)
 
