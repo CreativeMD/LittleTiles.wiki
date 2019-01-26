@@ -6,7 +6,7 @@ _Door_ and _Sliding Door_ are Structure types for the Little Recipe. With these 
    * There is no size limit for doors.
    * They rotate in a axis that can be set in a X, Y or Z position. 
    * The door is animated, which means it won't just change between a open and closed state. 
-   * As of pre100, rotating and sliding doors have collision boxes.
+   * As of pre100, rotating and sliding doors have collision boxes and will push all entities during animation.
 
 ## 1.1 Rotating Door
 
@@ -15,6 +15,10 @@ When creating a rotating door you are able to select the axis in which the door 
 ### 1.2 Sliding Door
 
 When creating a sliding door you are able to select the direction in which the door will slide. This direction can be in all three axis, towards positive and negative values.
+
+### 1.3 Advanced Door
+
+This door combines both door types, allowing you to create a timeline of events in order to make complex door movements.
 
 # 2. GUI
 
