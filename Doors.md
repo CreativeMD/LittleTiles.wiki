@@ -23,7 +23,7 @@ This door combines both door types, allowing you to create a timeline of events 
 # 2. GUI
 
 
-## 2.1 Rotating Door
+## 2.1 Rotating Door (Orientated)
 
 ![2019-01-26_15 01 42](https://user-images.githubusercontent.com/29471180/51791147-d639f400-2185-11e9-8b6f-6b0421821a09.png)
 
@@ -100,7 +100,7 @@ Saves the recipe in its current settings.
 ### 2.1.16. Preview Window
 Allows you to preview the whole structure, rotate and zoom in and out.
 
-
+## 2.2 Rotating Door (Fixed)
 
 ## 2.3 Sliding Door
 
@@ -170,7 +170,7 @@ Allows you to save the changes made in your door.
 ### 2.3.15. Preview Window
 Allows you to preview the whole structure, rotate and zoom in and out.
 
-# 3. Setting Up a Rotating/ Sliding Door
+# 3. [OUTDATED] Setting Up a Rotating/ Sliding Door
 
 The set up for both door types is very similar, aside from the settings in the Recipe. You can learn more about these settings in the GUI section for each type.
 
