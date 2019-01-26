@@ -5,7 +5,7 @@
 The _Little Chisel_ is the tool of choice when creating with Little Tiles. 
 
 The tool offers a wide variety of sculpting options to allow you to create almost anything. 
-To start sculpting open the GUI by left clicking while looking at a block.
+To start sculpting open the GUI by pressing **C**.
 
 # 2. GUI
 
@@ -24,7 +24,7 @@ To start sculpting open the GUI by left clicking while looking at a block.
 
 # 3. Chisel Modes
 
-Right clicking with the chisel draws a transparent ghost that shows the shape and size of your structure.
+Right clicking with the chisel sets the first corner and draws a transparent preview that shows the shape and size of your structure. Right click again sets the second corner and places the shape. The chisel offers a variety of shapes:
 
 ## 3.1. Box 
 
@@ -41,7 +41,7 @@ Draws an ellipse between two points
 ## 3.3. Cylinder 
 
 Draws a cylinder between two points with the added option of choosing between facing Up/Down, 
-                   North/South, and East/West. 
+                   North/South, and East/West. The flat surfaces of the cylinder will face the choosen orientation.
 
 ![chisel - cylinder](https://user-images.githubusercontent.com/29471180/39905760-62eea060-54b5-11e8-8df3-5b0088a3c058.gif)
 
