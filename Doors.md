@@ -30,7 +30,10 @@ When creating a sliding door you are able to select the direction in which the d
 
 ### 1.3 Advanced Door
 
-This door combines both door types, allowing you to create a timeline of events in order to make complex door movements.
+This door combines both door types, allowing you to create a timeline of events in order to make complex door movements. The example below shows a door that rotates 45 degrees and slides up by 2 blocks.
+
+
+![advanced 2](https://user-images.githubusercontent.com/29471180/51791490-1b145980-218b-11e9-8831-fe42563a8820.gif)
 
 # 2. GUI
 
@@ -211,6 +214,41 @@ Here's how to make a basic door:
 This method is the same for both rotating and sliding doors. All that changes are the settings described in the GUI section.
 
 # 4. Setting up an Advanced Door
+
+Setting up an Advanced Door can be quite tricky, so this section will present two examples (a simple and a more elaborate movement) and show you step by step how to achieve them.
+
+## 4.1 Example 1
+
+In this example, we'll want a door that moves upwards for 2 blocks and rotates 45 degrees. First, we'll need to set the keys. Keys are time points where an action will take place. In the example below, we set the values for our keys.
+
+![advanced 1](https://user-images.githubusercontent.com/29471180/51791494-236c9480-218b-11e9-80e8-fbd7b935de54.gif)
+
+Note that the yellow keys are there by default. All of those have a value of 0, meaning that by themselves they do nothing. When we set the second key at ROT Y with a value of 45, we are creating a transition. When you set two points of different value on the same movement line (in this case ROT Y), the mod will create an animation transition, from the first key to the second one. Since the first key is 0 and the second, located at the point 50 is 45 degrees, it'll smooth the animation from angle 0 to angle 45 in the time of 50 ticks (2,5 seconds). The same will happen at Off Y, where animation will transition from 0 to 2 in 50 ticks.
+
+So when we open the door two actions will occur at the same time: a rotation of 45 degree and a movement upwards of 2 blocks.
+
+![advanced 2](https://user-images.githubusercontent.com/29471180/51791490-1b145980-218b-11e9-8831-fe42563a8820.gif)
+
+## 4.2 Example 2
+
+In this example, we'll make a more complex movement. We want the door to have an animation of 4 seconds, which means 80 ticks. The movements are as follow:
+
+From 0 to 20 - Offset Z from 0 to -1
+
+From 20 to 40 - Nothing happens
+
+From 40 to 60 - Rotate Y in 360 degrees
+
+From 40 to 80 - Offset X and Y from 0 to 3
+
+Here is the complete setup:
+
+![2019-01-26_15 25 50](https://user-images.githubusercontent.com/29471180/51791501-3e3f0900-218b-11e9-87ef-d80199d0806b.png)
+
+And here's the result:
+
+![advanced 4](https://user-images.githubusercontent.com/29471180/51791701-d0e0a780-218d-11e9-8bdb-a5db16ba0321.gif)
+
 
 # 5. Tips and Tricks
 
