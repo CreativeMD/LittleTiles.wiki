@@ -80,5 +80,7 @@ Default value = false;
 
 Default value = 2;
 
+The higher the value, the faster LT tiles will load up. A value of 7 will make them load as fast as a vanilla block, but will have a much higher toll on performance.
+
 
 
