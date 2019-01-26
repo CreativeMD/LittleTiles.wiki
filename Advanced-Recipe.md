@@ -22,6 +22,10 @@ As the name implies, the Advanced Recipe is a version of the Little Recipe that 
 
 **Save** - Save the structure.
 
+# Functions
+
+For Simple Functions, refer to the [Little Recipe](https://github.com/CreativeMD/LittleTiles/wiki/Little-Recipe#3-types-of-structures) page, as these work the same way. For the Door Functions, refer to the [Doors ](https://github.com/CreativeMD/LittleTiles/wiki/Doors) page.
+
 # How to Use
 
 ## Saving a Structure
