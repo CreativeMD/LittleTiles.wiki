@@ -19,7 +19,7 @@ Gridsizes refer to the amount of times a vanilla block is divided when chiseling
 
 ![2018-07-30_16 53 21](https://user-images.githubusercontent.com/29471180/43426450-0b979658-942c-11e8-89c9-204e71b24779.png)
 
-A smaller grid size will allow for more detail, but could potentialy cost more performance wise, since you can have more tiles in the same block space.
+A smaller grid size will allow for more detail, but could potentially cost more performance wise, since you can have more tiles in the same block space.
 
 Combining two structures of different grid sizes in the same block space is possible, but the entire block space will always adopt the smaller gridsize (unless it's possible to combine the tiles with the Wrench).
 
@@ -28,9 +28,8 @@ Combining two structures of different grid sizes in the same block space is poss
 Structures are any object created with LT, let it be a furniture, wall, decoration, statue, etc. It may refer to a single block piece or a multiple block piece created via a Recipe.
 
 
-
-## Pixel
+## Voxel
 
 ![2018-07-30_16 54 07](https://user-images.githubusercontent.com/29471180/43426448-0ac2f0c4-942c-11e8-9da2-9af066c23cbc.png)
 
-When we refere to a Pixel, we are referering to the minimum size possible in a specific grid. So a 16 grid pixel would be equivalent to 4 32 grid pixels.
+A voxel is a 3D pixel. When we refere to a voxel, we are referring to the minimum size possible in a specific grid. So a 16 grid voxel would be the smallest size possible in a 16 grid, which would be the equivalent to 4 32 grid voxels.
