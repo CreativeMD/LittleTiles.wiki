@@ -10,7 +10,7 @@ _Door_ and _Sliding Door_ are Structure types for the Little Recipe. With these 
 
 ## 1.1 Rotating Door
 
-When creating a rotating door you are able to select the axis in which the door will rotate. This means that, unlike vanilla Minecraft doors, you can create doors in a variety of shapes and movements. This rotation movement can be done in all three axis.
+When creating a rotating door you are able to select the axis in which the door will rotate. This means that, unlike vanilla Minecraft doors, you can create doors in a variety of shapes and movements. This rotation movement can be done in all three axis. There's also two types of rotation: orientated and fixed.
 
 ### 1.2 Sliding Door
 
@@ -151,7 +151,7 @@ Allows you to set the duration of the door animation.
 ### 2.2.9. Save Settings 
 Allows you to save the changes made in your door.    
 
-# 3. Setting Up
+# 3. Setting Up a Rotating/ Sliding Door
 
 The set up for both door types is very similar, aside from the settings in the Recipe. You can learn more about these settings in the GUI section for each type.
 
@@ -171,10 +171,15 @@ Here's how to make a basic door:
 
 This method is the same for both rotating and sliding doors. All that changes are the settings described in the GUI section.
 
-# 4. Tips and Tricks
+# 4. Setting up an Advanced Door
 
-## 4.1 Rotating Door
+# 5. Tips and Tricks
+
+## 5.1 Rotating Door
 
 
-## 4.2 Sliding Door
+## 5.2 Sliding Door
+
+
+## 5.3 Advanced Door
 
