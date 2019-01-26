@@ -12,6 +12,18 @@ _Door_ and _Sliding Door_ are Structure types for the Little Recipe. With these 
 
 When creating a rotating door you are able to select the axis in which the door will rotate. This means that, unlike vanilla Minecraft doors, you can create doors in a variety of shapes and movements. This rotation movement can be done in all three axis. There's also two types of rotation: orientated and fixed.
 
+### 1.1.1 Orientated
+
+The door will always open at a 90 degree angle. After it reaches its ending position, it'll be "placed" back into the world, acting as an actual block. Because of this, if there's anything blocking the closed/open position, the door will refuse to open/close. 
+
+![rot step 3 - ori](https://user-images.githubusercontent.com/29471180/51791442-3894f380-218a-11e9-8ac6-c55acc8e09bc.gif)
+
+### 1.1.2 Fixed
+
+The rotation is fixed at an specific angle. After the door is fully opened, it will stay in an animated state, acting as an entity. This means that it won't take into consideration anything blocking the ending position. In the example below, the door opens in a 45 degree angle:
+
+![rot step 3 -fixed](https://user-images.githubusercontent.com/29471180/51791441-3894f380-218a-11e9-82ee-4ffbb3f89586.gif)
+
 ### 1.2 Sliding Door
 
 When creating a sliding door you are able to select the direction in which the door will slide. This direction can be in all three axis, towards positive and negative values.
@@ -102,6 +114,14 @@ Allows you to preview the whole structure, rotate and zoom in and out.
 
 ## 2.2 Rotating Door (Fixed)
 
+![2019-01-26_15 03 11](https://user-images.githubusercontent.com/29471180/51791149-d639f400-2185-11e9-8964-447748899515.png)
+
+Works almost identical as the Rotating Door (Orientated), except for:
+
+### 2.2.5. Angle Selection
+
+Allows you to select an angle for the door opening. Accepts negative values and values above 360.
+
 ## 2.3 Sliding Door
 
 ![2019-01-26_15 28 33](https://user-images.githubusercontent.com/29471180/51791155-d803b780-2185-11e9-80a0-28752543c99d.png)
@@ -170,7 +190,7 @@ Allows you to save the changes made in your door.
 ### 2.3.15. Preview Window
 Allows you to preview the whole structure, rotate and zoom in and out.
 
-# 3. [OUTDATED] Setting Up a Rotating/ Sliding Door
+# 3. Setting Up a Rotating/ Sliding Door
 
 The set up for both door types is very similar, aside from the settings in the Recipe. You can learn more about these settings in the GUI section for each type.
 
@@ -180,11 +200,11 @@ Here's how to make a basic door:
 
 ![2018-05-17_16 43 02](https://user-images.githubusercontent.com/29471180/40274833-8f0219da-5bb7-11e8-8ce5-84106b73dd8b.png)
 
-3.2. Put the door in a recipe by right clicking on both corners of the door (in our case, the bottom and upper part). Select your preferred settings and click Save:
+3.2. Put the door in either a Recipe by right clicking on both corners of the door (in our case, the bottom and upper part) or an Advanced Recipe by left clicking on the first corner and right clicking on the second corner. Select your preferred settings and Save it:
 
 ![door recipe](https://user-images.githubusercontent.com/29471180/40274769-ddcad716-5bb5-11e8-9aac-2667ea8f3a13.gif)
 
-3.3. Now, using the Wrench, extract the door from the recipe. 
+3.3. Now, using the Wrench, extract the door from the recipe. If you're using the Advanced Recipe, you can place it directly.
 
 ![door recipe craft](https://user-images.githubusercontent.com/29471180/40274772-e84f2656-5bb5-11e8-97f5-6dc639a7cd78.gif)
 
