@@ -25,11 +25,22 @@ This door combines both door types, allowing you to create a timeline of events 
 
 ## 2.1 Rotating Door
 
-![2018-05-17_16 49 06](https://user-images.githubusercontent.com/29471180/40274665-e48c724c-5bb2-11e8-8edc-bab20ba60e1a.png)
+![2019-01-26_15 01 42](https://user-images.githubusercontent.com/29471180/51791147-d639f400-2185-11e9-8b6f-6b0421821a09.png)
 
 ### 2.1.1. Structure Type 
 Allows you to select the type of Structure.  
-### 2.1.2. Swap Axis 
+### 2.1.2. Axis Preview
+Previews the block in the selected view point. This will allow you to select the exact spot to put the axis in. You can move the preview by holding left mouse button and dragging around the preview area. Also shows the side the door is facing relative to the X Y Z coordinates. The green dot represents the axis.
+### 2.1.3. Orientated Rotation type
+Sets the door rotation as oriented (90 degrees)
+
+### 2.1.4. Fixed Rotation type
+Set the rotation as fixed (any angle)
+
+### 2.1.5. Swap Normal
+### 2.1.6. Reset View 
+Resets the view to the original point of view.
+### 2.1.7. Change View
 Allows you to change which axis will be rotated.  
 
 Here are a few example of how the axis swap looks, and how the same door behaves in each of them:
@@ -52,30 +63,25 @@ Here are a few example of how the axis swap looks, and how the same door behaves
 
 ![door axis 3](https://user-images.githubusercontent.com/29471180/40274753-aafb1ada-5bb5-11e8-8207-e40632e7af2c.gif)
 
-### 2.1.3. Reset View 
-Resets the view to the original point of view.
-### 2.1.4. Flip View 
+### 2.1.8. Flip View 
 Flips the view to the opposite side.
 
 ![door flip view](https://user-images.githubusercontent.com/29471180/40274767-db5fe980-5bb5-11e8-8178-2fd979278ada.gif)
 
-### 2.1.5. Swap Normal 
-
-
-### 2.1.6. Axis Control 
+### 2.1.9. Axis Control 
 Use these arrow keys to control where the axis will be located. Holding CTRL while clicking the arrow keys will make you move the axis by one block (16 pixels) instead of 1 pixel.
 
 ![door ctrl](https://user-images.githubusercontent.com/29471180/40274762-d8cc1a9a-5bb5-11e8-8411-29f60ef3fa4e.gif)
 
-### 2.1.7. Even Selection 
+### 2.1.10. Even Selection 
 Allows you to set the axis in a point between pixels (whatever the grid is).
 
 ![door even](https://user-images.githubusercontent.com/29471180/40274765-da8a55cc-5bb5-11e8-89e6-18e9b37c08ec.gif)
 
-### 2.1.8. Save 
-Saves the Settings
+### 2.1.11. Grid Selection
+Selects the grid size used by the axis
 
-### 2.1.9. Duration 
+### 2.1.12. Duration 
 
 Allows you to select the duration in which the door will perform their animation.
 
@@ -85,21 +91,26 @@ Here's and example of different animation times (10, 50, 180);
 
 ![door duration](https://user-images.githubusercontent.com/29471180/40274764-d971a000-5bb5-11e8-96a8-e8ea1422e25b.gif)
 
-### 2.1.10. Preview Window
-Previews the block in the selected view point. This will allow you to select the exact spot to put the axis in. You can move the preview by holding left mouse button and dragging around the preview area. Also shows the side the door is facing relative to the X Y Z coordinates.
-### 2.1.11. Axis
-This green dot represents the axis. It will always show the axis as if it were going through the preview window, instead of showing it's length. Imagine like it will rotate that pixel while staying in place. Put it wherever you want the axis to be.
-### 2.1.12. Door Preview
-This represents the door you're making. In this case, it's viewed from the upper position.
+### 2.1.13. Name Field
+Allows you to name the door. This name will appear whenever you hover the recipe in your inventory, or by looking at the door with a mod like Waila.
+### 2.1.14. Clear Recipe
+Erases the recipe, reverting it to a blank state.
+### 2.1.15. Save
+Saves the recipe in its current settings.
+### 2.1.16. Preview Window
+Allows you to preview the whole structure, rotate and zoom in and out.
 
 
-## 2.2 Sliding Door
 
-![2018-08-12_19 59 30](https://user-images.githubusercontent.com/29471180/44007457-1fb0e1cc-9e6c-11e8-9af3-e7b4cfc2fe7e.png)
+## 2.3 Sliding Door
 
-### 2.2.1. Structure Type 
+![2019-01-26_15 28 33](https://user-images.githubusercontent.com/29471180/51791155-d803b780-2185-11e9-80a0-28752543c99d.png)
+
+### 2.3.1. Structure Type 
 Allows you to select the type of Structure.  
-### 2.2.2. Slide Direction
+### 2.3.2. Preview Window
+Allows you to see the door and the current direction it's facing.
+### 2.3.3. Slide Direction
 Allows you to change the direction the door will slide to. There are six options: Up, Down, North, South, West and East.
 
 **UP**
@@ -126,30 +137,38 @@ Allows you to change the direction the door will slide to. There are six options
 
 ![door east](https://user-images.githubusercontent.com/29471180/44007465-2b9bb322-9e6c-11e8-8074-1e974465105e.gif)
 
-### 2.2.3. Movement Distance
-Allows you to set how much the door will move. The following gif shows the difference between distances of 32, 16 and 8 pixels. 
+### 2.3.4. Relative Direction
+Points towards the direction the door will go. Always relative to your current position.
+### 2.3.5. Movement in Blocks
+Input how many full blocks the door will move in a specific direction.
+### 2.3.6. Movement Grid Size
+Chooses what grid size will be used on 2.3.7.
+### 2.3.7. Movement in Voxels
+Input how many Voxels the door will move in a specific direction, based on the grid size chosen in 2.3.6.
 
-![door distance](https://user-images.githubusercontent.com/29471180/44007459-23cded86-9e6c-11e8-8295-c29c8e4bc7df.gif)
 
-Note that this distance is relative to the grid the door is made of: if the door is 32 grid, a setting of 32 would move it one block, the equivalent of a setting of 16 for a 16 grid door. Also, the animation speed is the same regardless of distance.
 
-### 2.2.4. Reset View 
+### 2.3.8. Reset View 
 Same as the rotating door.
 
-### 2.2.5. Change View
+### 2.3.9. Change View
 Same as the rotating door.
 
-### 2.2.6. Flip View 
+### 2.3.10. Flip View 
 Same as the rotating door.
 
-### 2.2.7. Preview Window
-Previews the door on a top down view.
+### 2.3.11. Duration 
+Allows you to set the duration of the door animation. 
+### 2.3.12. Name Field
+Allows you to name the door. This name will appear whenever you hover the recipe in your inventory, or by looking at the door with a mod like Waila.
+### 2.3.13. Clear Recipe
+Erases the recipe, reverting it to a blank state.   
 
-### 2.2.8. Duration 
-Allows you to set the duration of the door animation.    
-
-### 2.2.9. Save Settings 
+### 2.3.14. Save Settings 
 Allows you to save the changes made in your door.    
+
+### 2.3.15. Preview Window
+Allows you to preview the whole structure, rotate and zoom in and out.
 
 # 3. Setting Up a Rotating/ Sliding Door
 
