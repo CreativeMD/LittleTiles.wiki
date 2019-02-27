@@ -5,7 +5,7 @@ The Particle Block is a special block that can emit various different particles.
 ![](https://i.imgur.com/ZiDssev.png)
 
 
-When placed for the first time, the tile will start emitting smoke particles. 
+When placed for the first time, the tile will start emitting smoke particles. If it does not, do not panic, just recraft and hope for the best.(This block cannot be placed through the little chisel directly, it must first be placed manually, and then pickblocked using the chisel to be placed properly. It also does not work in x32, x64 and so on.)
 
 ![particle block showcase](https://user-images.githubusercontent.com/29471180/38956959-8d1d2e20-432f-11e8-847c-be19f737405c.gif)
 
