@@ -90,6 +90,18 @@ Not yet. Redstone support is planned for a future release. In the meantime, ther
 
 ***
 
+### _**Can you add corner slices?**_
+
+Short answer is no. Long answer is: it's not completely out of the question, but it would take a lot of work to figure out all the complex calculations that allow buildng in all angles. Slices by themselves generated a lot of bugs, so you can imagine how much bugfixing corner slices would require. It would be nice to have, yes, but there are other things which are easier to implement and more useful in the long run.
+
+***
+
+### _**Is there a site where we can upload and share structures?**_
+
+Not yet, but it's planned. Our current focus is finishing all the features for the 1.5 release, then we can think about other stuff. For now, visit our Discord and check the #showcase channel, sometimes people post their structures there!
+
+***
+
 ### _**Do tiles maintain certain block characteristics?**_
 
 For the most part, yes. A structure made of glowstone will emit light, a door made of obsidian will be blast resistant and a hanging concrete structures will still release falling powder particle.
