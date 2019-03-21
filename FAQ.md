@@ -10,6 +10,8 @@
 [What if I change the resource pack then?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#what-if-i-change-the-resource-pack-then)  
 ["Structure not Loaded" message](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#im-trying-to-break-something-but-it-says-structure-not-loaded-and-wont-allow-me-to-break-it-what-do-i-do)  
 [Does redstone work with doors?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#does-redstone-work-with-the-doors)  
+[Can you add corner slices?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ/_edit#can-you-add-corner-slices)  
+[Is there a site where we can upload and share structures?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ/_edit#is-there-a-site-where-we-can-upload-and-share-structures)    
 [Do tiles maintain certain block characteristics?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#do-tiles-maintain-certain-block-characteristics)  
 [Is there any way to make a structure emit light without using a light emiting block? ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-any-way-to-make-a-structure-emit-light-without-using-a-light-emiting-block)  
 [Is there a limit to the amount of structures I can place?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-a-limit-to-the-amount-of-structures-i-can-place)  
