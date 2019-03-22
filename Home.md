@@ -10,6 +10,11 @@ Text is powerful, but you might want to check out some video tutorials to get a 
 
 [![](https://img.youtube.com/vi/Bfg88rRNocA/maxresdefault.jpg)](https://www.youtube.com/watch?v=Bfg88rRNocA&list=PLQzDSnrhrcyyJ4DiirrFtGhyfd8ws-fpf)
 
+Slightly outdated tutorial:
+
+
+[<img src="https://img.youtube.com/vi/CFc__lVNWQY/maxresdefault.jpg" alt="drawing" width="400"/>](https://www.youtube.com/watch?v=CFc__lVNWQY&list=PLqDcvVfNOtHqZd2Cbi1jjepLpfXtn7g0B)
+
 ***
 
 The following pages are still incomplete. Please be patient until they are finished:
