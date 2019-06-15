@@ -37,3 +37,4 @@
 | Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | Kiro / Resuz |
 |Replay Mod | 2.13 | 1.5.0 pre100 | Almost Compatible | Doors don't render during animation | Resuz |
 | PlayerShopsRPG | Sponge plugin | 1.5.0 pre 135 | Compatible | Structures crafted from the recipe are all sellable | Jolihan |
+| Locks | 1.2.1 | 1.5.0 pre 135 | Incompatible | Locks don't work on LT doors |  Kiro |
