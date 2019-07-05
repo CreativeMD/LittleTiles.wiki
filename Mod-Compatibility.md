@@ -38,3 +38,4 @@
 |Replay Mod | 2.13 | 1.5.0 pre100 | Almost Compatible | Doors don't render during animation | Resuz |
 | PlayerShopsRPG | Sponge plugin | 1.5.0 pre 135 | Compatible | Structures crafted from the recipe are all sellable | Jolihan |
 | Locks | 1.2.1 | 1.5.0 pre 135 | Incompatible | Locks don't work on LT doors |  Kiro |
+| Real Trains Mod | 2.4.7 | 1.5.0 pre 135 | Incompatible | Multiple features (such as doors, slices) won't work |  Dushess |
