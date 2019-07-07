@@ -31,7 +31,7 @@
 | Better Foliage | 2.1.10 | 1.5.0 pre 97 | Almost Compatible | Chiseling a leaf or log block will turn off their respective effects | Kiro |
 | OpenBlocks Elevator| 1.4.0 | 1.5.0 pre 97 | Compatible  | Thin LT structure can be put on the top of the Elevator block and you will still be able to teleport the player up and down | Kiro |
 | Online Picture Frame| 1.4.17 | 1.5.0 pre 97 | Compatible | Works perfectly | CreativeMD |
-| Optifine| D3 or older | 1.5.0 pre 100 | Uncompatible | Not supported | CreativeMD |
+| Optifine| D3 or older | 1.5.0 pre 100 | Incompatible | Not supported | CreativeMD |
 | Optifine| E1 | 1.5.0 pre 100 | Compatible |  | Kiro / CreativeMD |
 | Carry On |  | 1.5.0 pre 97 |  |  | MineCrak / Kiro |
 | Flat Colored Blocks | 6.5 | 1.5.0 pre 97 | Compatible | All blocks work fine | Kiro / Resuz |
@@ -39,3 +39,4 @@
 | PlayerShopsRPG | Sponge plugin | 1.5.0 pre 135 | Compatible | Structures crafted from the recipe are all sellable | Jolihan |
 | Locks | 1.2.1 | 1.5.0 pre 135 | Incompatible | Locks don't work on LT doors |  Kiro |
 | Real Trains Mod | 2.4.7 | 1.5.0 pre 135 | Incompatible | Multiple features (such as doors, slices) won't work |  Dushess |
+| MDXLib/AlienVsPredator | --- | 1.5.0 pre 146 | Almost compatible | Door animations don't play out well |  Predator |
