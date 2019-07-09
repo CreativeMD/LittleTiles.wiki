@@ -2,9 +2,9 @@
 
 # Chat Commands
 
-## Turn Grid 1 tiles into vanilla blocks
+## To Vanilla
 
-Allows you to turn tiles that are grid size 1 into vanilla blocks to save on performance.
+Allows you to turn tiles that are grid size 1 into vanilla blocks, if possible, to save on performance.
 
 **Comand:** /lt-tovanilla
 
