@@ -2,6 +2,14 @@
 
 # Chat Commands
 
+## Turn Grid 1 tiles into vanilla blocks
+
+Allows you to turn tiles that are grid size 1 into vanilla blocks to save on performance.
+
+**Comand:** /lt-tovanilla
+
+MORE INFO COMING SOON
+
 ## Export/Import
 
 Allows you to export/import creations between worlds, as well as share them with other players.
