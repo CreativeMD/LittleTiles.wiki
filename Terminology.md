@@ -25,7 +25,9 @@ Combining two structures of different grid sizes in the same block space is poss
 
 ## Structure
 
-Structures are any object created with LT, let it be a furniture, wall, decoration, statue, etc. It may refer to a single block piece or a multiple block piece created via a Recipe.
+Structures are any object created with LT, let it be a furniture, wall, decoration, statue, etc. It may refer to a single block piece or a multiple block piece created via a Recipe. 
+
+Little Tiles offers a variety of functionality to these structures, which we refer to as Structure Types. With them, you are not limited to only decorational objects, but working chairs, doors, storage, beds and others.
 
 
 ## Voxel
