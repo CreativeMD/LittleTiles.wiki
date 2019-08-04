@@ -16,6 +16,7 @@
 [Is there any way to make a structure emit light without using a light emiting block? ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-any-way-to-make-a-structure-emit-light-without-using-a-light-emiting-block)  
 [Is there a limit to the amount of structures I can place?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-a-limit-to-the-amount-of-structures-i-can-place)  
 [Can you port newer features back to 1.7.10/1.8.9/1.10.2?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#can-you-port-newer-features-back-to-17101891102)  
+[What about future versions, such as 1.13 or 1.14?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ/_edit#what-about-future-versions-such-as-113-or-114)
 [Are there any mods that are incompatible with LittleTiles?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#are-there-any-mods-that-are-incompatible-with-littletiles)  
 [Is there any place where I can keep contact with other players that use this mod, or the mod author himself?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#is-there-any-place-where-i-can-keep-contact-with-other-players-that-use-this-mod-or-the-mod-author-himself)  
 
@@ -40,7 +41,7 @@ There are multiple reasons as to why this could be happening:
 
 First of all, make sure you tried the solutions presented on the question above. If everything is in order and you use Optifine, make sure to Enable VBOs. If grass and leaves are invisible, try setting Mipmap level to at least 1.
 
-If you're using pre100 for 1.12.2 with Optifine, make sure it's the E1 version. Earlier versions no longer works on pre100 and above.
+If you're using pre100 or beyond for 1.12.2 with Optifine, make sure it's at least the E1 version. Earlier versions no longer works on pre100 and above.
 
 
 ***
@@ -82,7 +83,7 @@ All LT Structures take their textures from the blocks used to build them. If the
 
 ### _**I'm trying to break something but it says "Structure not Loaded" and won't allow me to break it. What do I do?**_
 
-In these cases, equip the wrench and break the structure in question. Other mods like WorldEdit also work.
+In these cases, equip the wrench and break the structure in question. Other mods like WorldEdit also work. Reloading the chunk may also work in specific cases.
 
 ***
 
@@ -100,7 +101,7 @@ Short answer is no. Long answer is: it's not completely out of the question, but
 
 ### _**Is there a site where we can upload and share structures?**_
 
-Not yet, but it's planned. Our current focus is finishing all the features for the 1.5 release, then we can think about other stuff. For now, visit our Discord and check the #showcase channel, sometimes people post their structures there!
+Not yet, but it's planned. Our current focus is finishing all the features for the 1.5 release, then we can think about other stuff. For now, visit our Discord and check the #export channel, where people are free to post their creations for others to use!
 
 ***
 
@@ -118,13 +119,18 @@ Shift right clicking a block using a glowstone dust will make that structure emi
 
 ### _**Is there a limit to the amount of structures I can place?**_
 
-Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the [Cubic Chunks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2792887-cubic-chunks-mod-almost-infinite-world-height-and) mod, as it increases this limit.
+Yes, there is. It's very difficult to reach, but there is a limit of tiles per Chunk, denominated Chunk Storage Limit. After reaching this limit, any additional tiles won't be saved when leaving the world. An alternative to this would be to install the [Cubic Chunks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2792887-cubic-chunks-mod-almost-infinite-world-height-and) mod, as it uses, well, cubic chunks, decreasing the chance of going over the limit.
 
 ***
 
-### _**Can you port newer features back to 1.7.10/1.8.9/1.10.2**_
+### _**Can you port newer features back to 1.7.10/1.8.9/1.10.2/1.11?**_
 
-At the moment we can only support two versions at the same time (1.11 and 1.12). Since Creative Team consists only of two people, supporting multiple versions would slow down development of new features, delaying them. New releases of older version will only occur for bug fixes.
+At the moment, our only focus is to develop for 1.12.2. Since Team Creative only has 1 active developer, supporting multiple versions would slow down development of new features. New releases of older version will only occur for major bug fixes, if those happen. Eventually, support will be dropped completely for older versions.
+
+***
+### _**What about future versions, such as 1.13 or 1.14?**_
+
+Porting to 1.13 is out of the question, but a 1.14 port will be considered once Forge development reaches stability and LT version 1.5.0 is released.
 
 ***
 
