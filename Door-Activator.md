@@ -28,7 +28,7 @@ The Door Activator requires two things: a X number of pre created doors (refered
 
 The structure above contains two Fixed doors that open inwards (one has a 90 degree angle rotation, while the other rotates at -90 degree) and a dark oak plank frame, which will act as the new tile, the parent structure.
 
-To make a double door, first we'll need to simply place both doors in position and add the frame to it. Reminder that the frame is not required, as any extra tile will work, even if it's single, completely transparent voxel.
+To make a double door, first we'll need to simply place both doors in position and add the frame to it. Reminder that it doesn't necesseraly need to be a frame, as any extra tile will work, even if it's single, completely transparent voxel.
 
 Once everything is in position, select the whole thing with the Advanced Recipe and on the dropdown menu, select "Door Activator".
 
