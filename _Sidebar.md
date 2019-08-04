@@ -27,6 +27,9 @@
   * [Little Wrench](https://github.com/CreativeMD/LittleTiles/wiki/Little-Wrench)
   * [Little Workbench](https://github.com/CreativeMD/LittleTiles/wiki/Little-Workbench)
 
+* **STRUCTURE TYPES**
+  * [Door Activator](https://github.com/CreativeMD/LittleTiles/wiki/Door-Activator)
+
 * **OTHERS**
   * [Online Pictureframe](https://github.com/CreativeMD/LittleTiles/wiki/Online-Pictureframe)
   * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
