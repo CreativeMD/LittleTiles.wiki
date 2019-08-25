@@ -6,6 +6,7 @@
 [All blocks become black when painted](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#all-blocks-become-black-if-i-try-to-paint-them-how-do-i-fix-this)  
 [I created a door but it won't open. I'm right clicking but nothing is happening. Why is that?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#i-created-a-door-but-it-wont-open-im-right-clicking-but-nothing-is-happening-why-is-that)  
 [I'm getting a "Not enough space for material" when I try to hammer a block.](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#im-getting-a-not-enough-space-for-material-when-i-try-to-hammer-a-block)  
+[I can't break my doors.](https://github.com/CreativeMD/LittleTiles/wiki/FAQ/_edit#i-cant-break-my-doors)  
 [What happens if I use a mod block (like from the Chisel mod) in a LT Structure and later delete that mod? Will my LT Structure disappear?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#what-happens-if-i-use-a-mod-block-like-from-the-chisel-mod-in-a-lt-structure-and-later-delete-that-mod-will-my-lt-structure-disappear)  
 [What if I change the resource pack then?](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#what-if-i-change-the-resource-pack-then)  
 ["Structure not Loaded" message](https://github.com/CreativeMD/LittleTiles/wiki/FAQ#im-trying-to-break-something-but-it-says-structure-not-loaded-and-wont-allow-me-to-break-it-what-do-i-do)  
@@ -67,6 +68,11 @@ Most likely something is blocking the door. In order of the door to work, the sp
 ### _**I'm getting a "Not enough space for material" when I try to hammer a block.**_
 
 In survival, you need a Little Container to store the bits you hammered. If you don't have one, or don't have enough space in one, then this message appears.
+
+***
+### _**I can't break my doors.**_
+
+In cases of doors that have movements that will make them not allign correcly with the grid system, doors stay in a "entity" state. As such, you'll have to close it so it goes back to the original position. If you selected the "Stay Animated Option", you'll have to right click the door with a wrench and select "Destroy Animation". You'll not get the door back in this case, however.
 
 ***
 
