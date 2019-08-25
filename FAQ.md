@@ -107,7 +107,7 @@ Short answer is no. Long answer is: it's not completely out of the question, but
 
 ### _**Is there a site where we can upload and share structures?**_
 
-Not yet, but it's planned. Our current focus is finishing all the features for the 1.5 release, then we can think about other stuff. For now, visit our Discord and check the #export channel, where people are free to post their creations for others to use!
+Not yet, but it's planned. Our current focus is finishing all the features for the 1.5 release, then we can think about other stuff. For now, visit our Discord and check the #export channel, where people are free to post their creations for others to use! You can also visit our subreddit too!
 
 ***
 
