@@ -13,3 +13,5 @@ The use of these structures is identical to that of the [Export and Import Comma
 ## Videos
 
 [![](http://img.youtube.com/vi/1RT8f87Rh2U/0.jpg)](http://www.youtube.com/watch?v=1RT8f87Rh2U "")
+
+Explanation of Importing and Exporting structures, as well as explaining the selection of large structures. By TacoRedneck.
