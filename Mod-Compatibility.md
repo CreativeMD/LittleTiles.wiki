@@ -2,7 +2,7 @@
 
 **Compatible:** Works perfectly;
 
-**Almost Compatible:** Most of it works, but a few features may not (mossy blocks from Chisel, for example);
+**Almost Compatible:** Most of it works, but one or two features may not;
 
 **Partial:** Works to a certain extent, with a certain amount of features being incompatible;
 
@@ -40,4 +40,4 @@
 | Locks | 1.2.1 | 1.5.0 pre 135 | Incompatible | Locks don't work on LT doors |  Kiro |
 | Real Trains Mod | 2.4.7 | 1.5.0 pre 135 | Incompatible | Multiple features (such as doors, slices) won't work |  Dushess |
 | MDXLib/AlienVsPredator | --- | 1.5.0 pre 146 | Almost compatible | Door animations don't play out well |  Predator |
-| Multimine | --- | 1.5.0 pre 174 | Almost compatible | Broken structures don't return the item and glitch out the area they were placed in |  Spookland |
+| Multimine | --- | 1.5.0 pre 174 | Partial | Broken structures don't return the item and glitch out the area they were placed in |  Spookland |
