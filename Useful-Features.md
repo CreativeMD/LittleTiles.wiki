@@ -44,14 +44,14 @@ If you have more than one door within the blockspace you are trying to open:
 
 Name each individual door with a unique name in the recipe. 
 
-Then use
-**Command:**/lt-open x y z door1
+Then use:
+/lt-open x y z door1
 
 replacing "door1" with the name you gave your door
 
 you can open more named doors by just adding the names on to the end of the command like so:
 
-**Command:** /lt-open x y z door1 door2 door3
+/lt-open x y z door1 door2 door3
 
 
 # Keybinds
