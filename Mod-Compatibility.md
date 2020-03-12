@@ -15,8 +15,10 @@
 
 | Mod Name    | Tested version | LT Version | Compatibility Level             | Description     | Credit |
 | ----------- | ----------- | ----------- | ------------------ | --------------- | ----------------|
-| Chisel | 0.2.0.31 | 1.5.0 pre 100 | Compatible | Everything works | Kiro |
-| Chisel & Bits | X | 1.5.0 pre 97 | Partial | C&B structures can be converted to LT structures and vice versa, but structures converted from LT to C&B loose any unique LT characteristics. LT tiles that contain slices or colored tiles won't be converted to C&B| Kiro |
+| Chisel | 0.2.0.31 | 1.5.0 pre 199 | Compatible | Everything works | Kiro |
+| Connected Textures Mod | 1.0.1.30 | 1.5.0 pre 199 | Incompatible| Connected textures are broken | Kiro |
+| Connected Textures Mod | 1.0.1.29 | 1.5.0 pre 199 | Compatible | Everything works | Kiro |
+| Chisel & Bits | X | 1.5.0 pre 199 | Partial | C&B structures can be converted to LT structures and vice versa, but structures converted from LT to C&B loose any unique LT characteristics. LT tiles that contain slices or colored tiles won't be converted to C&B| Kiro |
 | Thut's Tech | 6.0.15 | 1.5.0 pre 97 | Incompatible | Tiles used for the elevator won't render | Kiro / Dushess |
 | Albedo Colored Lights | 1.1.1 | 1.5.0 pre 100 | Compatible | LT structures will be correctly iluminated and will emit the correct light color | Kiro / CreativeMD|
 | Debarked Woods | 1.0.4 | 1.5.0 pre 97 | Compatible | Works completely, in every log rotation | Kiro |
@@ -41,3 +43,4 @@
 | Real Trains Mod | 2.4.7 | 1.5.0 pre 135 | Incompatible | Multiple features (such as doors, slices) won't work |  Dushess |
 | MDXLib/AlienVsPredator | --- | 1.5.0 pre 146 | Almost compatible | Door animations don't play out well |  Predator |
 | Multimine | --- | 1.5.0 pre 174 | Partial | Broken structures don't return the item and glitch out the area they were placed in |  Spookland |
+| FPS Reducer | 1.12.2-1.14.1 | 1.5.0 pre 199 | Incompatible | Causes crashes | Lays24MC - Stefanie |
