@@ -1,3 +1,5 @@
+![](https://imgur.com/1ft9j6s)
+
 Welcome to the LittleTiles wiki!
 
 Discord: https://discord.gg/mrhchEp
