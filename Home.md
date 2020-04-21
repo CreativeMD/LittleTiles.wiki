@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1ft9j6s.png)
+![](https://i.imgur.com/nL3sJqI.png)
 
 Welcome to the LittleTiles wiki!
 
