@@ -7,8 +7,7 @@
 * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
 * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
 * [Survival Mode](https://github.com/CreativeMD/LittleTiles/wiki/Survival-Mode)
-* **USER MADE TUTORIALS**
-  * [The Basics of Little Tiles, by DragonGaming88](https://github.com/CreativeMD/LittleTiles/wiki/The-Basics-of-Little-Tiles,-by-DragonGaming88)
+
 * **TOOLS**
   * [Advanced Recipe](https://github.com/CreativeMD/LittleTiles/wiki/Advanced-Recipe)
   * [Little Bag](https://github.com/CreativeMD/LittleTiles/wiki/Little-Bag)
@@ -33,3 +32,6 @@
 * **OTHERS**
   * [Online Pictureframe](https://github.com/CreativeMD/LittleTiles/wiki/Online-Pictureframe)
   * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
+
+* **USER MADE TUTORIALS**
+  * [The Basics of Little Tiles, by DragonGaming88](https://github.com/CreativeMD/LittleTiles/wiki/The-Basics-of-Little-Tiles,-by-DragonGaming88)
