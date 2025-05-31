@@ -1,6 +1,6 @@
 # What is the Little Blueprint <img src="https://github.com/user-attachments/assets/e2f0628d-baa4-442e-8f61-a3e764869a2d" alt="Little Blueprint" width="32" height="32">
 
-The **Little Blueprint** will become a familiar tool that you'll use. Its primary use is to save your tiles as a structure or a copy of the tiles. A **Structure** is a tile(s) grouped by a Little Blueprint that acts as a block rather than individual tiles. Being able to place copies of your tiles and structures will help to speed up your builds. In addition to this, you can set each structure with a specific **Structure Type**. These include but are not limited to a ladder, door, bed, and storage. We cover all of these and other structure types in further detail in this wiki. 
+The **Little Blueprint** will become a familiar tool that you'll use often. Its primary use is to save your tiles as a structure or a copy of the tiles. A **Structure** is a tile(s) grouped by a Little Blueprint that acts as a block rather than individual tiles. Being able to place copies of your tiles and structures will help to speed up your builds. In addition to this, you can set each structure with a specific **Structure Type**. These include but are not limited to a ladder, door, bed, and storage. We cover all of these and other structure types in further detail in this wiki. 
 
 ## How to use?
 
