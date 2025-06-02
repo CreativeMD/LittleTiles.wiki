@@ -36,7 +36,7 @@ In the image above, the "Sign Post" is the root or top parent of all other struc
 
 ### Structure Type List
 
-The Structure Type List is located at the center top of the blueprint recipe interface. Clicking it will list all the structure types you can select. Once selected, additional settings will appear below the type list, and the structure you have highlighted in the hierarchy list will become that type of structure.
+The Structure Type List is located at the center top of the interface. In the image below, "Fixed", which is shown in the box at the top, indicates the type of the highlighted structure in the hierarchical list. Clicking it will list all the structure types you can select. To scroll, use the mouse's scroll wheel. Once selected, additional settings will appear below the type list, and the structure you have highlighted in the hierarchy list will become that type of structure.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="720">
