@@ -19,11 +19,11 @@ Under all of those options is a slide bar to control the scale of the tiles. In 
 
 ## The Blueprint Recipe Interface
 
+The Little Blueprint's structure recipe interface has undergone significant changes since its initial introduction. It may not look familiar if you used it in previous versions, but it still does all the same and more. 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/cbe12981-1098-4f2c-b1ac-754d222a6dd7" alt="Little Blueprint Structure Interface Save" width="1280">
 </p>
 
-The Little Blueprint's structure recipe interface has undergone significant changes since its initial introduction. It may not look familiar if you used it in previous versions, but it still does all the same and more. 
 ### Hierarchical Structure List
 
 In the image above, the panel on the left, where "<fixed 0>" is highlighted in yellow, is the hierarchical tree list of structures. It will show the order of the parent-child relationships for all structures in the blueprint. The order structures are placed inside the hierarchy is only important to pay attention to when working with doors, as parent doors will move all of their child structures. Each structure will be labeled with either its user-set name or its Child ID, along with its structure type. The following example illustrates how the hierarchy displays names when custom names are applied.
