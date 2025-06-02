@@ -42,3 +42,15 @@ The Structure Type List is located at the center top of the interface. In the im
 <img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="720">
 </p>
 
+### Structure Modify Controls
+The series of square buttons under the hierarchical structure list helps to control the order, position, and even add or remove structures inside the blueprint. 
+<p align="left">
+<img src="https://github.com/user-attachments/assets/d33d8af7-f4c0-4017-b331-5345ccffb9dd" alt="Structure Modify Controls" >
+</p>
+
+
+### Add Structure 
+
+<img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
+
+Clicking the Add button will open an additional layer that lists the structures in the inventory. 
