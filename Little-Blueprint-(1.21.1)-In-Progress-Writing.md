@@ -45,7 +45,7 @@ In the animation above, the "Sign" structure is going from the child of "Chains"
 The Structure Type List is located at the center top of the interface. In the image below, "Fixed", which is shown in the box at the top, indicates the type of the highlighted structure in the hierarchical list. Clicking it will list all the structure types you can select. To scroll, use the mouse's scroll wheel. Once selected, additional settings will appear below the type list, and the structure you have highlighted in the hierarchy list will become that type of structure.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="720">
+<img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="520">
 </p>
 
 ## Structure Modify Controls
@@ -58,7 +58,7 @@ The series of square buttons under the hierarchical structure list helps to cont
 
 ### Add Structure <img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
 
-Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. Also, in the middle panel, structures can be unchecked so that they are not added to the blueprint. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 At the bottom of this layer, there are three buttons. "Cancel", as its name implies, will end the structure adding process. "Reload" will refresh the list of structures in the inventory. And lastly, "Import" will add the selected structures to the blueprint.
 
 <p align="center">
@@ -79,9 +79,20 @@ Selecting either the Move Structure Up or Move Structure Down buttons will move 
 
 ### Move Structures <img src="https://github.com/user-attachments/assets/4a32fbd2-8b6b-4a0f-a987-fe65009d13b7" alt="Move Structures" width="32" >
 
-The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/446ce86a-324b-4efb-8e45-0c1dfd06cdaa" alt="Move Structures" width="720">
-<img src="https://github.com/user-attachments/assets/ac0fa6a9-f3b6-4eb6-bde2-70b78b06d3be" alt="Move checked" height="372">
+</p>
+
+* Left Panel
+* * By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. In the image below, all of the structures will be moved simultaneously.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ac0fa6a9-f3b6-4eb6-bde2-70b78b06d3be" alt="Move checked" height="300">
+</p>
+
+* Center Controls
+* * In the image below, the first text field that contains "0" will move the structure(s) by that many blocks. The drop-down menu to the right of the text field that is set to "16" will set the grid size that the following text field to the right will abide by. The last text field to the right, which contains "1", will move the structure 1/16 of a block. If the drop-down menu were set to "32", then it would move the structure 1/32 of a block. 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ac7e2d61-0b6c-41c8-81df-cc0c242aa61d" alt="Move checked" width="155">
 </p>
