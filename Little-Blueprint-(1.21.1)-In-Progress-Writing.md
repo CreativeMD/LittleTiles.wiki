@@ -4,7 +4,7 @@ The **Little Blueprint** will become a familiar tool that you'll use often. Its 
 
 # How to use?
 
-Most of the Little Tools use only the left or right mouse button, but the Little Blueprint uses both mouse buttons. They are used to select the first and second points that will define the cubed area that the blueprint will save. Currently, the blueprint can only select a cubed area at a grid size of 1. Once two points are selected, press the **Configure Tool Key** to open the first settings interface, as seen below.
+Most of the Little Tools use only the left or right mouse button, but the Little Blueprint uses both mouse buttons. They are used to select the first and second points that will define the cubed area that the blueprint will save. Currently, the blueprint can only select a cubed area at a grid size of 1. Once two points are selected, press the **Configure Tool Key** to open the first settings interface, as seen in Figure A.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a73a852a-2af4-42b6-9251-64fdf4955c8c" alt="Little Blueprint Save Configure" width="510">
 <br /><b>Figure A: Little Blueprint Save Configure</b>
@@ -16,7 +16,7 @@ Most of the Little Tools use only the left or right mouse button, but the Little
 * The "_**LittleTiles Blocks**_" option will save any tiles within the save area. 
 * Lastly, when the "**_Remember Structures_**" option is selected, the blueprint will retain the structure type of any structure it has. When unselected, it will save the structure as tiles instead. For example, an Advanced Door structure needs to be modified. In that case, unchecking this option will cause the door to become tiles that can be modified once saved and placed as a copy. 
 
-Under all of those options is a slide bar to control the scale of the tiles. In the image above, it is saving tiles made in the grid size 16. We can make it shrink to the largest grid size enabled. In this case, the grid size is 32. Therefore, it will reduce the structure to half its original size if set to 32. This is also true but in reverse, for a grid size of 8, where the structure is doubled in size. Clicking **_"Clear"_** will wipe the two points that have been saved, and they will have to be selected again. Clicking "_**Save**_" will open the next interface for controlling the structure's behavior, as seen below.
+Under all of those options is a slide bar to control the scale of the tiles. In Figure A, it is saving tiles made in a grid size of 16. We can make it shrink to the largest grid size enabled. In this case, the grid size is 32. Therefore, it will reduce the structure to half its original size if set to 32. This is also true but in reverse, for a grid size of 8, where the structure is doubled in size. Clicking **_"Clear"_** will wipe the two points that have been saved, and they will have to be selected again. Clicking "_**Save**_" will open the next interface for controlling the structure's behavior, as seen below.
 
 ## The Blueprint Recipe Interface
 
@@ -28,14 +28,14 @@ The Little Blueprint's structure recipe interface has undergone significant chan
 
 ### Hierarchical Structure List
 
-In the image above, the panel on the left, where "<fixed 0>" is highlighted in yellow, is the hierarchical tree list of structures. It will show the order of the parent-child relationships for all structures in the blueprint. The order structures placed inside the hierarchy are only important to pay attention to when working with doors, as parent doors will move all of their child structures. Each structure will be labeled with either its user-set name or its Child ID, along with its structure type. The following example illustrates how the hierarchy displays names when custom names are applied.
+In Figure A1, the panel on the left, where "<fixed 0>" is highlighted in yellow, is the "_**Hierarchical Structure**_" tree list of structures. It will display the order of "_**parent-child**_" relationships for all structures in the blueprint. The order in which the structures appear in the hierarchical list is only necessary to pay attention to when working with doors, as parent doors will move all their child structures. Each structure will be labeled with either its user-set name or its "_**Child ID**_", along with its structure type. Figure A2 illustrates how the hierarchy displays names when custom names are applied.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/83ccc0c4-7722-42f0-a8b3-63a78ac3bedd" alt="" width="510" >
 <br /><b>Figure A2: Structures Named</b>
 </p>
 
-In the image above, the "Sign Post" is the root or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference the image above, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. If the hierarchical order of the structures was not correct for the build in the past, the order would have to be corrected by placing them back in the proper order and saving it once more. However, the structures in the hierarchical list can now be rearranged within the structure by either dragging or using the Structure Modify Controls located below the list. By dragging the structures, you can change the child ID of a structure, swap a child structure with its parent, or move a child structure from one parent to a different parent.
+In Figure A2, the "Sign Post" is the "**_Root_**" or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference Figure A2, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. If the hierarchical order of the structures was not correct for the build in the past, the order would have to be corrected by placing them back in the proper order and saving it once more. However, the structures in the hierarchical list can now be rearranged within the structure by either dragging or using the Structure Modify Controls located below the list. By dragging the structures, you can change the child ID of a structure, swap a child structure with its parent, or move a child structure from one parent to a different parent.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/76e7e0ab-b377-4964-9329-bf3a5aac3e69" alt="Click and Drag" width="255" >
@@ -46,7 +46,7 @@ In the animation above, the "Sign" structure is going from the child of "Chains"
 
 ### Structure Type Menu
 
-The Structure Type menu is located at the center top of the interface. In the image below, "Fixed", which is shown in the box at the top, indicates the type of the highlighted structure in the hierarchical list. Clicking it will list all the structure types you can select. To scroll, use the mouse's scroll wheel. Once selected, additional settings will appear below the type list, and the structure you have highlighted in the hierarchy list will become that type of structure.
+The Structure Type menu is located at the center top of the interface. In Figure A3, "Fixed", which is shown in the box at the top, indicates the type of the highlighted structure in the hierarchical list. Clicking it will list all the structure types you can select. To scroll, use the mouse's scroll wheel. Once selected, additional settings will appear below the type list, and the structure you have highlighted in the hierarchy list will become that type of structure.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="720">
@@ -94,3 +94,12 @@ The Move Structures button is used to move the physical location of the structur
 </p>
 
 On the left side is the "_**Structure Select**_" panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, it allows one structure to be moved at a time, but if the "_**Move selected**_" button at the bottom is pressed, it will switch to "_**Move checked**_." When Move Checked is active, any structure with a check next to it will be moved. You can see this change in Figure B2. Once the structure(s) are selected, the controls in the middle, "_**Structure Movement Controls**_," will move the selected structure(s). In the first text field that contains "0", the structure(s) will move by that many blocks. Next to it is the "_**Grid Size**_" drop-down menu, set to "16," which determines the grid size that the following text field will adhere to. The last text field, which contains "1," will move the structure 1/16 of a block. If the drop-down menu were set to "32," it would move the structure 1/32 of a block. Lastly, the compass direction will determine the direction of the movement previously spoken of. The panel on the right is identical to the Camera View panel in the blueprint's recipe interface, excluding the animation play controls. The "_**Cancel**_" button on the bottom left will exit the Move Structures layer without saving any changes you made. The "_**Test Overlap**_" button on the bottom right will verify that no structure's tiles are currently overlapping or intercepting with one another. If there are overlapping tiles, they will be highlighted in red in the Camera View. The "_**Save**_" button at the bottom right will save any movement changes made. However, it will not fully apply unless you click the Save button inside the Blueprint Recipe Interface as well.
+
+### Merge 2 Structures <img src="https://github.com/user-attachments/assets/c06a6f7a-6f22-40ad-84c3-7d3dc05a7910" alt="Merge Structures" width="32" >
+
+Before clicking the "_**Merge 2 Structures**_" button, select one from the structure hierarchical list that you want to merge into. After pressing the button, an additional layer will open, asking to choose a second structure from the hierarchical list. As shown in Figure B3, there is a drop-down menu that will show all other available structures that are already a part of the blueprint. Clicking "_**Cancel**_" will end and prevent the merging from taking place. Whereas, pressing "**_Save_**" will apply the merge between the two structures. However, this will not fully take effect until the save button is clicked in the blueprint recipe interface.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/17e8ed98-d1fd-4079-a531-4ce8760bc787" title="Merge Structures" width="360">
+<br /><b>Figure B3: Merge Structures</b>
+</p>
