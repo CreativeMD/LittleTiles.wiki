@@ -42,15 +42,29 @@ The Structure Type List is located at the center top of the interface. In the im
 <img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="720">
 </p>
 
-### Structure Modify Controls
+## Structure Modify Controls
 The series of square buttons under the hierarchical structure list helps to control the order, position, and even add or remove structures inside the blueprint. 
-<p align="left">
+<p align="center">
 <img src="https://github.com/user-attachments/assets/d33d8af7-f4c0-4017-b331-5345ccffb9dd" alt="Structure Modify Controls" >
 </p>
 
 
-### Add Structure 
+### Add Structure <img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
 
-<img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
+Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+At the bottom of this layer, there are three buttons. "Cancel", as its name implies, will end the structure adding process. "Reload" will refresh the list of structures in the inventory. And lastly, "Import" will add the selected structures to the blueprint.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e13231ac-e6ad-4489-92e5-d78a6c02ce04" alt="Add Structure" width="720">
+</p>
 
-Clicking the Add button will open an additional layer that lists the structures in the inventory. 
+### Duplicate Structure <img src="https://github.com/user-attachments/assets/377d424f-f568-4845-86cc-627b89ca267b" alt="Duplicate Structure" width="32" > 
+
+Clicking the Duplicate Structure button will copy and paste the currently selected structure from the hierarchical structure list to the blueprint. It will appear as if nothing was added, as the original structure overlaps with it. Clicking save after duplicating will result in an error stating that there are overlapping tiles. To fix this, please review the "Move Structures" button under "Structure Modify Controls". Or click the Delete button if it was a mistake.
+
+### Delete Structure <img src="https://github.com/user-attachments/assets/fddc6e7a-fb77-4a85-b96b-955cb1e3dc4a" alt="Delete Structure" width="32" > 
+
+When pressing the Delete button, a verification layer will appear, asking to agree to deleting the selected structure. The hierarchical structure list can be used to choose the structure to be deleted.
+
+### Move Structure Up / Down <img src="https://github.com/user-attachments/assets/6bdd1a6c-6810-4fb1-bf13-9cd11b7959c8" alt="Move Structure Up" width="32" > <img src="https://github.com/user-attachments/assets/556b480f-6869-4e59-a47b-83b0957b52cd" alt="Move Structure Down" width="32" > 
+
+Selecting either the Move Structure Up or Move Structure Down buttons will move the currently selected structure inside the hierarchical structure list to be moved inside its parent. This will change the chosen structure's child ID.
