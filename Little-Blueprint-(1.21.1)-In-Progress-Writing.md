@@ -1,12 +1,13 @@
 # What is the Little Blueprint <img src="https://github.com/user-attachments/assets/e2f0628d-baa4-442e-8f61-a3e764869a2d" alt="Little Blueprint" width="32" height="32">
 
-The **Little Blueprint** will become a familiar tool that you'll use often. Its primary use is to save your tiles as a structure or a copy of the tiles. A **Structure** is a tile(s) grouped by a Little Blueprint that acts as a block rather than individual tiles. Being able to place copies of your tiles and structures will help to speed up your builds. In addition to this, you can set each structure with a specific **Structure Type**. These include but are not limited to a ladder, door, bed, and storage. We cover all of these and other structure types in further detail in this wiki. 
+The **Little Blueprint** will become a familiar tool that you'll use often. Its primary use is to save your tiles as a structure or a copy of the tiles. A **Structure** is a tile(s) grouped by a Little Blueprint that acts as a block rather than individual tiles. Being able to place copies of your tiles and structures will help to speed up your builds. In addition to this, you can set each structure with a specific **Structure Type**. These include, but are not limited to, a ladder, a door, a bed, and storage. We cover all of these and other structure types in further detail in this wiki. 
 
 # How to use?
 
-Most of the Little Tools use only the left or right mouse button, but the Little Blueprint uses both mouse buttons. They are used to select the first and second points that will define the cubed area the blueprint will save. Currently, the blueprint can only select a cubed area at a grid size of 1. Once two points are selected, press the **Configure Tool Key** to open the first settings interface, as seen below.
+Most of the Little Tools use only the left or right mouse button, but the Little Blueprint uses both mouse buttons. They are used to select the first and second points that will define the cubed area that the blueprint will save. Currently, the blueprint can only select a cubed area at a grid size of 1. Once two points are selected, press the **Configure Tool Key** to open the first settings interface, as seen below.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a73a852a-2af4-42b6-9251-64fdf4955c8c" alt="Little Blueprint Save Configure" width="510">
+<br /><b>Figure A: Little Blueprint Save Configure</b>
 </p>
 
 At the top is a drop-down menu that only lists "_**Area**_" at the moment. Below that are four checkbox options. 
@@ -21,21 +22,24 @@ Under all of those options is a slide bar to control the scale of the tiles. In 
 
 The Little Blueprint's structure recipe interface has undergone significant changes since its initial introduction. It may not look familiar if you used it in previous versions, but it still does all the same and more. 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cbe12981-1098-4f2c-b1ac-754d222a6dd7" alt="Little Blueprint Structure Interface Save" width="1280">
+<img src="https://github.com/user-attachments/assets/cbe12981-1098-4f2c-b1ac-754d222a6dd7" alt="Little Blueprint Recipe Interface" width="1280">
+<br /><b>Figure A1: Little Blueprint Recipe Interface</b>
 </p>
 
 ### Hierarchical Structure List
 
-In the image above, the panel on the left, where "<fixed 0>" is highlighted in yellow, is the hierarchical tree list of structures. It will show the order of the parent-child relationships for all structures in the blueprint. The order structures are placed inside the hierarchy is only important to pay attention to when working with doors, as parent doors will move all of their child structures. Each structure will be labeled with either its user-set name or its Child ID, along with its structure type. The following example illustrates how the hierarchy displays names when custom names are applied.
+In the image above, the panel on the left, where "<fixed 0>" is highlighted in yellow, is the hierarchical tree list of structures. It will show the order of the parent-child relationships for all structures in the blueprint. The order structures placed inside the hierarchy are only important to pay attention to when working with doors, as parent doors will move all of their child structures. Each structure will be labeled with either its user-set name or its Child ID, along with its structure type. The following example illustrates how the hierarchy displays names when custom names are applied.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/83ccc0c4-7722-42f0-a8b3-63a78ac3bedd" alt="" width="510" >
+<br /><b>Figure A2: Structures Named</b>
 </p>
 
-In the image above, the "Sign Post" is the root or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference the image above, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. If the hierarchical order of the structures was not correct for the build in the past, the order would have to be corrected by placing them down again and saving it once more. However, the structures in the hierarchical list can now be rearranged within the structure by either dragging or using the Structure Modify Controls located below the list. By dragging the structures, you can change the child ID of a structure, swap a child structure with its parent, or move a child structure from one parent to a different parent.
+In the image above, the "Sign Post" is the root or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference the image above, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. If the hierarchical order of the structures was not correct for the build in the past, the order would have to be corrected by placing them back in the proper order and saving it once more. However, the structures in the hierarchical list can now be rearranged within the structure by either dragging or using the Structure Modify Controls located below the list. By dragging the structures, you can change the child ID of a structure, swap a child structure with its parent, or move a child structure from one parent to a different parent.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/76e7e0ab-b377-4964-9329-bf3a5aac3e69" alt="Click and Drag" width="255" >
+<br /><b>Figure A2: Click and Drag</b>
 </p>
 
 In the animation above, the "Sign" structure is going from the child of "Chains" to the second child of "Sign Post."
@@ -46,6 +50,7 @@ The Structure Type List is located at the center top of the interface. In the im
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/36b5914c-39c7-417b-97a4-421dfd3be333" alt="Structure Type Menu" width="520">
+<br /><b>Figure A3: Structure Type Menu</b>
 </p>
 
 ## Structure Modify Controls
@@ -53,16 +58,18 @@ The Structure Type List is located at the center top of the interface. In the im
 The series of square buttons under the hierarchical structure list helps to control the order, position, and even add or remove structures inside the blueprint. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d33d8af7-f4c0-4017-b331-5345ccffb9dd" alt="Structure Modify Controls" >
+<img src="https://github.com/user-attachments/assets/d33d8af7-f4c0-4017-b331-5345ccffb9dd" alt="Structure Modify Controls" width="155">
+<br /><b>Figure B: Structure Modify Controls</b>
 </p>
 
 ### Add Structure <img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
 
-Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. Also, in the middle panel, structures can be unchecked so that they are not added to the blueprint. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. Additionally, in the middle panel, structures can be unchecked to prevent them from being added to the blueprint. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 At the bottom of this layer, there are three buttons. "Cancel", as its name implies, will end the structure adding process. "Reload" will refresh the list of structures in the inventory. And lastly, "Import" will add the selected structures to the blueprint.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/e13231ac-e6ad-4489-92e5-d78a6c02ce04" alt="Add Structure" width="720">
+<br /><b>Figure B1: Add Structures</b>
 </p>
 
 ### Duplicate Structure <img src="https://github.com/user-attachments/assets/377d424f-f568-4845-86cc-627b89ca267b" alt="Duplicate Structure" width="32" > 
@@ -79,20 +86,20 @@ Selecting either the Move Structure Up or Move Structure Down buttons will move 
 
 ### Move Structures <img src="https://github.com/user-attachments/assets/4a32fbd2-8b6b-4a0f-a987-fe65009d13b7" alt="Move Structures" width="32" >
 
-The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. In the image below, all of the structures will be moved simultaneously. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/446ce86a-324b-4efb-8e45-0c1dfd06cdaa" alt="Move Structures" width="720">
+<img src="https://github.com/user-attachments/assets/446ce86a-324b-4efb-8e45-0c1dfd06cdaa" title="Move Structures" width="720">
+<br /><b>Figure B2: Move Structures</b>
 </p>
 
-* Left Panel
-* * By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. In the image below, all of the structures will be moved simultaneously.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ac0fa6a9-f3b6-4eb6-bde2-70b78b06d3be" alt="Move checked" height="300">
+<br /><b>Figure B3: Move Checked</b>
 </p>
 
-* Center Controls
-* * In the image below, the first text field that contains "0" will move the structure(s) by that many blocks. The drop-down menu to the right of the text field that is set to "16" will set the grid size that the following text field to the right will abide by. The last text field to the right, which contains "1", will move the structure 1/16 of a block. If the drop-down menu were set to "32", then it would move the structure 1/32 of a block. 
+In the image below, the first text field that contains "0" will move the structure(s) by that many blocks. The drop-down menu to the right of the text field that is set to "16" will set the grid size that the following text field to the right will abide by. The last text field to the right, which contains "1", will move the structure 1/16 of a block. If the drop-down menu were set to "32", then it would move the structure 1/32 of a block. 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ac7e2d61-0b6c-41c8-81df-cc0c242aa61d" alt="Move checked" width="155">
+<br /><b>Figure B4: Move Structures Controls</b>
 </p>
