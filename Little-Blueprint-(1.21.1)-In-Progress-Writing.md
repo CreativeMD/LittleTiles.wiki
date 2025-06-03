@@ -86,20 +86,14 @@ Selecting either the Move Structure Up or Move Structure Down buttons will move 
 
 ### Move Structures <img src="https://github.com/user-attachments/assets/4a32fbd2-8b6b-4a0f-a987-fe65009d13b7" alt="Move Structures" width="32" >
 
-The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. In the image below, all of the structures will be moved simultaneously. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/446ce86a-324b-4efb-8e45-0c1dfd06cdaa" title="Move Structures" width="720">
+<img src="https://github.com/user-attachments/assets/a1e633e1-a794-48a0-b361-17cfb242d1da" title="Move Structures" width="720">
 <br /><b>Figure B2: Move Structures</b>
 </p>
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/ac0fa6a9-f3b6-4eb6-bde2-70b78b06d3be" alt="Move checked" height="300">
-<br /><b>Figure B3: Move Checked</b>
-</p>
+* On the left side is the "_**Structure Select**_" panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, it allows one structure to be moved at a time, but if the button "Move selected" at the bottom is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. You can see this change in Figure B2.
 
-In the image below, the first text field that contains "0" will move the structure(s) by that many blocks. The drop-down menu to the right of the text field that is set to "16" will set the grid size that the following text field to the right will abide by. The last text field to the right, which contains "1", will move the structure 1/16 of a block. If the drop-down menu were set to "32", then it would move the structure 1/32 of a block. 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/ac7e2d61-0b6c-41c8-81df-cc0c242aa61d" alt="Move checked" width="155">
-<br /><b>Figure B4: Move Structures Controls</b>
-</p>
+* The controls in the middle are the "_**Structure Movement Controls**_," they will move the structure(s) selected in the Structure Select panel. In Figure B2, the first text field that contains "0" will move the structure(s) by that many blocks. The drop-down menu to the right of the text field that is set to "16" will set the grid size that the following text field to the right will abide by. The last text field to the right, which contains "1", will move the structure 1/16 of a block. If the drop-down menu were set to "32", then it would move the structure 1/32 of a block. 
+
