@@ -32,7 +32,13 @@ In the image above, the panel on the left, where "<fixed 0>" is highlighted in y
 <img src="https://github.com/user-attachments/assets/83ccc0c4-7722-42f0-a8b3-63a78ac3bedd" alt="" width="510" >
 </p>
 
-In the image above, the "Sign Post" is the root or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference the image above, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. 
+In the image above, the "Sign Post" is the root or top parent of all other structures saved inside the blueprint. It will always have a child ID of zero. In this instance, each structure has a child ID of zero because it is the first child of its parent. Continuing to reference the image above, the "Chains" structure is the child of "Sign Post" and the parent of the "Sign" structure. If the hierarchical order of the structures was not correct for the build in the past, the order would have to be corrected by placing them down again and saving it once more. However, the structures in the hierarchical list can now be rearranged within the structure by either dragging or using the Structure Modify Controls located below the list. By dragging the structures, you can change the child ID of a structure, swap a child structure with its parent, or move a child structure from one parent to a different parent.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/76e7e0ab-b377-4964-9329-bf3a5aac3e69" alt="Click and Drag" width="255" >
+</p>
+
+In the animation above, the "Sign" structure is going from the child of "Chains" to the second child of "Sign Post."
 
 ### Structure Type List
 
@@ -43,16 +49,18 @@ The Structure Type List is located at the center top of the interface. In the im
 </p>
 
 ## Structure Modify Controls
+
 The series of square buttons under the hierarchical structure list helps to control the order, position, and even add or remove structures inside the blueprint. 
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d33d8af7-f4c0-4017-b331-5345ccffb9dd" alt="Structure Modify Controls" >
 </p>
-
 
 ### Add Structure <img src="https://github.com/user-attachments/assets/4be6f439-7483-4478-b7dd-c4b1e0b0692a" alt="Add Structure" width="32" >
 
 Before selecting the Add button, choose which existing structure inside the blueprint should be the added structure's parent. To do this, select the structure inside the hierarchical structure list. Clicking the Add button will open the additional layer, shown below, where structures in the inventory can be added to the blueprint. The panel on the left side shows the list of structures in the inventory. After selecting a structure, the middle panel will display the hierarchical structure list for that structure. The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
 At the bottom of this layer, there are three buttons. "Cancel", as its name implies, will end the structure adding process. "Reload" will refresh the list of structures in the inventory. And lastly, "Import" will add the selected structures to the blueprint.
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/e13231ac-e6ad-4489-92e5-d78a6c02ce04" alt="Add Structure" width="720">
 </p>
@@ -63,8 +71,17 @@ Clicking the Duplicate Structure button will copy and paste the currently select
 
 ### Delete Structure <img src="https://github.com/user-attachments/assets/fddc6e7a-fb77-4a85-b96b-955cb1e3dc4a" alt="Delete Structure" width="32" > 
 
-When pressing the Delete button, a verification layer will appear, asking to agree to deleting the selected structure. The hierarchical structure list can be used to choose the structure to be deleted.
+When the Delete button is pressed, a verification layer will appear, asking to confirm the deletion of the selected structure. The hierarchical structure list can be used to choose the structure to be deleted.
 
 ### Move Structure Up / Down <img src="https://github.com/user-attachments/assets/6bdd1a6c-6810-4fb1-bf13-9cd11b7959c8" alt="Move Structure Up" width="32" > <img src="https://github.com/user-attachments/assets/556b480f-6869-4e59-a47b-83b0957b52cd" alt="Move Structure Down" width="32" > 
 
 Selecting either the Move Structure Up or Move Structure Down buttons will move the currently selected structure inside the hierarchical structure list to be moved inside its parent. This will change the chosen structure's child ID.
+
+### Move Structures <img src="https://github.com/user-attachments/assets/4a32fbd2-8b6b-4a0f-a987-fe65009d13b7" alt="Move Structures" width="32" >
+
+The Move Structures button is used to move the physical location of the structures. When pressed, a new layer, shown below, will open, providing controls for moving one or more structures inside the blueprint. On the left side is the panel that lists the hierarchical structures of the blueprint. This is where the structure(s) to be moved are selected. By default, only one structure can be moved at a time, but if the button "Move selected" at the bottom of the left panel is pressed, it will switch to "Move checked." When "Move checked" is active, any structure that has a check next to it will be moved. The controls in the middle will move the structure(s). The panel on the right is identical to the camera view panel in the blueprint's recipe interface, excluding the animation play controls.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/446ce86a-324b-4efb-8e45-0c1dfd06cdaa" alt="Move Structures" width="720">
+<img src="https://github.com/user-attachments/assets/ac0fa6a9-f3b6-4eb6-bde2-70b78b06d3be" alt="Move checked" height="372">
+</p>
