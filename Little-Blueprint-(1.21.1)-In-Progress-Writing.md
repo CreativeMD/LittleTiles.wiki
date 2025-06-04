@@ -103,3 +103,6 @@ Before clicking the "_**Merge 2 Structures**_" button, select one from the struc
 <img src="https://github.com/user-attachments/assets/17e8ed98-d1fd-4079-a531-4ce8760bc787" title="Merge Structures" width="360">
 <br /><b>Figure B3: Merge Structures</b>
 </p>
+
+## Camera Viewport
+On the right side of the blueprint recipe interface is the "_**Camera Viewport**_." This is where the current structure and any accompanying animation can be viewed.
