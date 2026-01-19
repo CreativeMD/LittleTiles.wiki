@@ -3,11 +3,19 @@
 - [Frequently Asked Questions](https://github.com/CreativeMD/LittleTiles/wiki/FAQ)
 - [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 
-**Usage guides**
+**Guides**
 - [Little Blueprint](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)-In-Progress-Writing) [**WIP**]
+- All the Little Tools
+- Little Workbench
+- Signaling
+- Little Importer/Exporter
+- Commands
+
+**Cookbook**
+- How to add custom sounds? [**WIP**]
 
 <details>
-  <summary>Older versions info</summary>
+  <summary>Older versions info (before 1.21.1)</summary>
 
    #### [Home](https://github.com/CreativeMD/LittleTiles/wiki/Home-(archive))
    * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
