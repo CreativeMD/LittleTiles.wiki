@@ -3,8 +3,9 @@
 * [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 * Getting started
 
+<details>
+  <summary>Older versions info</summary>
 
-* **Legacy (_1.12_)**
   * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
   * [Config File](https://github.com/CreativeMD/LittleTiles/wiki/Config-File)
   * [Useful Commands, Features and Keybinds](https://github.com/CreativeMD/LittleTiles/wiki/Useful-Features)
@@ -33,3 +34,4 @@
     * [Doors Tutorial](https://github.com/CreativeMD/LittleTiles/wiki/Doors)
   * **USER MADE TUTORIALS**
     * [The Basics of Little Tiles, by DragonGaming88](https://github.com/CreativeMD/LittleTiles/wiki/The-Basics-of-Little-Tiles,-by-DragonGaming88)
+</details>
