@@ -15,7 +15,7 @@
 - How to add custom sounds?
 
 <details>
-  <summary>Older versions info (before 1.21.1)</summary>
+  <summary><b>Older versions(before 1.21.1)</b></summary>
 
    #### [Home](https://github.com/CreativeMD/LittleTiles/wiki/Home-(archive))
    * [Crafting Recipes](https://github.com/CreativeMD/LittleTiles/wiki/Crafting-Recipes)
