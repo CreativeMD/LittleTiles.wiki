@@ -6,7 +6,11 @@ First-by-first check [FAQ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ) p
 Discord: https://discord.gg/mrhchEp
 ***
 #### Table of contents
-- 
+- Terminology
+- Configuration
+  - Mod config
+  - Key binds
+- Performance tips
 
 ![](https://img.youtube.com/vi/mLpcnihVPoU/maxresdefault.jpg)
 ***
@@ -16,7 +20,7 @@ Discord: https://discord.gg/mrhchEp
 > **Work In Progress**
 
 Some words about /cmdconfig command and manual file edit
-### Client config
+### Config file
 > **TODO**
-### Server config
+### Key binds
 > **TODO**
