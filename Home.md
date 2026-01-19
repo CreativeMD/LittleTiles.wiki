@@ -22,7 +22,7 @@ Discord: https://discord.gg/mrhchEp
 > **Work In Progress**
 
 Some words about /cmdconfig command and manual file edit
-### Config file
+### Mod config
 > **TODO**
 ### Key binds
 > **TODO**
