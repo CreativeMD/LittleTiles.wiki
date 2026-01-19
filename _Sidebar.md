@@ -12,7 +12,7 @@
 - Commands
 
 **Cookbook**
-- How to add custom sounds? [**WIP**]
+- How to add custom sounds?
 
 <details>
   <summary>Older versions info (before 1.21.1)</summary>
