@@ -1,5 +1,5 @@
 #### General
-- [Getting started]()
+- [Getting started](https://github.com/CreativeMD/LittleTiles/wiki)
 - [Frequently Asked Questions](https://github.com/CreativeMD/LittleTiles/wiki/FAQ)
 - [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 
