@@ -15,7 +15,7 @@ Discord: https://discord.gg/mrhchEp
 <br/>
 
 ![](https://img.youtube.com/vi/mLpcnihVPoU/maxresdefault.jpg)
-***
+
 
 ## Configuration
 > [!WARNING]
