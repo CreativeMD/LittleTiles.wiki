@@ -4,7 +4,7 @@
 - [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 
 **Usage guides**
-- [Little Blueprint](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)-In-Progress-Writing) (**WIP**)
+- [Little Blueprint](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)-In-Progress-Writing) | **WIP**
 
 <details>
   <summary>Older versions info</summary>
