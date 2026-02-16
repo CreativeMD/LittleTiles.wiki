@@ -1,0 +1,6 @@
+# Introduction
+
+More often than [**Little Blueprint**](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)-In-Progress-Writing) you'll use the rest of **Little Tools**. The **Little Chisel** is to build and modify (also destroy) bits, the **Little Brush** is to coloring them and the **Little Hammer** is to destroy. There is also a **Little Wrench** to deal with **Signals** and a **Little Screwdriver** to _[NO DATA]_. The **Little Saw** currently has no functionality. Additionally, in **Survival** mode you'll need a bag to store bits and **Color Units**. Each of these tools have a bunch of **Usage Modes**, that is described in sufficient detail in this wiki.
+
+# The grid <img width="24" height="24" alt="grid" src="https://github.com/user-attachments/assets/4f43b3ee-12fe-4007-9826-b89085236cc4" />
+The Minecraft world is located on a coordinate **Grid** - 1x1 block. You can see it yourself, by pressing `F3`+`G` in the game: a single Minecraft chunk is  The Little Tiles grid works in  
