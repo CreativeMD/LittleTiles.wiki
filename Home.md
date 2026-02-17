@@ -6,7 +6,6 @@ First-by-first check [FAQ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ) p
 Discord: https://discord.gg/mrhchEp
 
 ## Table of contents
-- Terminology
 - Configuration
   - Mod config
   - Key binds
