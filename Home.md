@@ -5,20 +5,15 @@ First-by-first check [FAQ](https://github.com/CreativeMD/LittleTiles/wiki/FAQ) p
 
 Discord: https://discord.gg/mrhchEp
 
-## Table of contents
-- Configuration
-  - Mod config
-  - Key binds
-- Performance tips
-
 <br/>
 
 ![](https://img.youtube.com/vi/mLpcnihVPoU/maxresdefault.jpg)
 
+> [!WARNING]
+> **The content below is still being written, the data may not be complete.**
 
 ## Configuration
-> [!WARNING]
-> **Work In Progress**
+> **TODO**
 
 Some words about /cmdconfig command and manual file edit
 ### Mod config
