@@ -4,8 +4,8 @@
 - [Mod Compatibility](https://github.com/CreativeMD/LittleTiles/wiki/Mod-Compatibility)
 
 **Guides**
-- [Little Blueprint](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)-In-Progress-Writing) [**WIP**]
-- All the Little Tools
+- [Little Blueprint](https://github.com/CreativeMD/LittleTiles/wiki/Little-Blueprint-(1.21.1)) [**WIP**]
+- [All the Little Tools](https://github.com/CreativeMD/LittleTiles/wiki/All-the-Little-Tools-(1.21.1)) [**WIP**]
 - Little Workbench
 - Signaling
 - Little Importer/Exporter
