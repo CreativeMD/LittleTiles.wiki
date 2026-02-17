@@ -1,4 +1,3 @@
-## Configuration
 > [!WARNING]
 > **This page is still being written, the data may not be complete.**
 
